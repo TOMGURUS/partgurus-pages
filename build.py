@@ -1,9 +1,12 @@
 """Turn data/<shop>.json into plain HTML pages: one per shop, one per video.
 
 Run: python3 build.py     (writes shops/<shop>/index.html and shops/<shop>/<video>/index.html)
-Set LISTED = True when the pages are ready for Google.
+Set LISTED = True when the pages are ready for Google (the page maker reads it from here).
+
+The page maker in the PartGurus admin builds the same pages from base44/shared/shopPages.ts.
+Change both together, because each one rebuilds pages the other one made.
 """
-import html, json, pathlib
+import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent
 LISTED = False
@@ -31,6 +34,14 @@ def clock(s):
 
 def short(text, limit=155):
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0].rstrip(",.;") + "..."
+
+
+def paragraphs(text):
+    return "".join(f"<p>{e(p.strip())}</p>" for p in re.split(r"\n\s*\n", text) if p.strip())
+
+
+def keep(d):
+    return {k: x for k, x in d.items() if x}
 
 
 def faq(qa):
@@ -67,7 +78,9 @@ def page(title, desc, body, data, image, root):
 
 
 def thumb(v):
-    return f"{PAGES}/{v['image']}" if v.get("image") else f"https://i.ytimg.com/vi/{v['yt']}/hqdefault.jpg"
+    if v.get("image"):
+        return f"{PAGES}/{v['image']}"
+    return f"https://image.mux.com/{v['mux']}/thumbnail.jpg?width=960" if v.get("mux") else f"https://i.ytimg.com/vi/{v['yt']}/hqdefault.jpg"
 
 
 def embed(v):
@@ -76,7 +89,7 @@ def embed(v):
 
 def cards(videos, prefix):
     return '<div class="grid">' + "".join(
-        f'<a class="card" href="{prefix}{v["page"]}/"><img src="{(prefix or './') + '../../' + v['image'] if v.get('image') else thumb(v)}" alt="" loading="lazy"><b>{e(v["title"])}</b><small>{clock(v["seconds"])}</small></a>'
+        f'<a class="card" href="{prefix}{v["page"]}/"><img src="{(prefix or './') + '../../' + v['image'] if v.get('image') else thumb(v)}" alt="" loading="lazy"><b>{e(v["title"])}</b><small>{clock(v["seconds"]) if v.get("seconds") else "Watch"}</small></a>'
         for v in videos) + "</div>"
 
 
@@ -85,9 +98,13 @@ def qa_html(qa):
 
 
 def cta(s):
-    tel = "".join(c for c in s["phone"] if c.isdigit())
+    links = []
+    if s.get("phone"):
+        links.append(f'<a href="tel:+{"".join(c for c in s["phone"] if c.isdigit())}">{e(s["phone"])}</a>')
+    if s.get("website_url"):
+        links.append(f'<a href="{e(s["website_url"])}">{e(s["name"])}\'s own website</a>')
     return (f'<div class="cta"><a class="btn" href="{SITE}/shops/{s["slug"]}?quote=1">Request a quote</a>'
-            f'<span><a href="tel:+{tel}">{e(s["phone"])}</a> · <a href="{e(s["website_url"])}">{e(s["name"])}\'s own website</a></span></div>')
+            f'<span>{" · ".join(links)}</span></div>')
 
 
 def shop_page(s, videos, qa):
@@ -101,16 +118,20 @@ def shop_page(s, videos, qa):
 {cards(videos, '')}
 <h2>What they do</h2>
 {''.join(f'<p>{e(p)}</p>' for p in s['about'])}
-{tags}
-<h2>Questions buyers ask</h2>
-{qa_html(qa)}"""
-    biz = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": s["name"], "description": s["card_blurb"],
-           "url": s["website_url"], "telephone": s["phone"], "foundingDate": str(s["year_founded"]), "slogan": s["tagline"], "knowsAbout": s["processes"],
-           "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressRegion": s["state"], "addressCountry": "US"}}
-    return page(f"{s['name']} | {s['city']}, {s['state']} | PartGurus", short(s["card_blurb"]), body, [biz, faq(qa)], thumb(videos[0]), "../../")
+{tags}"""
+    if qa:
+        body += "\n<h2>Questions buyers ask</h2>\n" + qa_html(qa)
+    biz = keep({"@context": "https://schema.org", "@type": "LocalBusiness", "name": s["name"], "description": s["card_blurb"],
+                "url": s.get("website_url"), "telephone": s.get("phone"), "foundingDate": str(s.get("year_founded") or ""), "slogan": s.get("tagline"), "knowsAbout": s["processes"],
+                "address": keep({"@type": "PostalAddress", "addressLocality": s.get("city"), "addressRegion": s.get("state"), "addressCountry": "US"})})
+    place = ", ".join(x for x in (s.get("city"), s.get("state")) if x)
+    title = " | ".join(x for x in (s["name"], place, "PartGurus") if x)
+    return page(title, short(s["card_blurb"]), body, [biz, faq(qa)] if qa else [biz], thumb(videos[0]), "../../")
 
 
-def video_page(s, v, videos, qa):
+def video_page(s, v, videos, shop_qa):
+    # A video carries its own questions, or True to show the shop's.
+    qa = v["qa"] if isinstance(v.get("qa"), list) else shop_qa if v.get("qa") else []
     parts = [f"""<p class="crumb"><a href="{SITE}/shops">Shops</a> / <a href="../">{e(s['name'])}</a></p>
 <h1>{e(v['title'])}</h1>
 <iframe class="video" src="{embed(v)}" title="{e(v['title'])}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>"""]
@@ -119,34 +140,34 @@ def video_page(s, v, videos, qa):
     if v.get("problem"):
         parts.append(f'<h2>What this video answers</h2><p>{e(v["problem"])}</p>')
     if v.get("summary"):
-        parts.append(f'<h2>In short</h2><p>{e(v["summary"])}</p>')
-    else:
+        parts.append(f'<h2>In short</h2>{paragraphs(v["summary"])}')
+    elif s["about"]:
         parts.append(f'<h2>About {e(s["name"])}</h2><p>{e(s["about"][0])}</p>')
     parts.append(cta(s))
-    if v.get("qa"):
+    if qa:
         parts.append("<h2>Questions buyers ask</h2>" + qa_html(qa))
-    if v.get("notes"):
+    if v.get("notes") and v.get("yt"):
         rows = ""
         for t, n in v["notes"]:
             m, sec = map(int, t.split(":"))
             rows += f'<li><a href="https://www.youtube.com/watch?v={v["yt"]}&amp;t={m * 60 + sec}s">{t}</a><span>{e(n)}</span></li>'
         parts.append(f'<h2>What\'s in the video, minute by minute</h2><ul class="times">{rows}</ul>')
     if v.get("transcript"):
-        parts.append(f'<h2>Transcript</h2><p>{e(v["transcript"])}</p>')
+        parts.append(f'<h2>Transcript</h2>{paragraphs(v["transcript"])}')
     others = [o for o in videos if o is not v]
     if others:
         parts.append(f'<h2>More from {e(s["name"])}</h2>' + cards(others, "../"))
     else:
         parts.append(f'<p style="margin-top:40px"><a href="../">See everything {e(s["name"])} does</a></p>')
-    desc = short(v.get("summary") or f"{v['title']}. A video from {s['name']}, {s['card_blurb'][0].lower()}{s['card_blurb'][1:]}")
-    obj = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": desc, "thumbnailUrl": thumb(v),
-           "duration": f"PT{v['seconds'] // 60}M{v['seconds'] % 60}S", "embedUrl": embed(v),
+    blurb = f", {s['card_blurb'][0].lower()}{s['card_blurb'][1:]}" if s["card_blurb"] else ""
+    desc = short(" ".join(v["summary"].split()) if v.get("summary") else f"{v['title']}. A video from {s['name']}{blurb}")
+    obj = keep({"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": desc, "thumbnailUrl": thumb(v),
+           "duration": f"PT{v['seconds'] // 60}M{v['seconds'] % 60}S" if v.get("seconds") else None, "embedUrl": embed(v),
            "publisher": {"@type": "Organization", "name": "PartGurus", "url": SITE},
-           "about": {"@type": "Organization", "name": s["name"], "url": s["website_url"]}}
-    if v.get("transcript"):
-        obj["transcript"] = v["transcript"]
+           "about": keep({"@type": "Organization", "name": s["name"], "url": s.get("website_url")}),
+           "transcript": v.get("transcript")})
     name = v["title"] if s["name"] in v["title"] else f"{v['title']} | {s['name']}"
-    return page(f"{name} | PartGurus", desc, "\n".join(parts), [obj] + ([faq(qa)] if v.get("qa") else []), thumb(v), "../../../")
+    return page(f"{name} | PartGurus", desc, "\n".join(parts), [obj] + ([faq(qa)] if qa else []), thumb(v), "../../../")
 
 
 for f in sorted((ROOT / "data").glob("*.json")):
