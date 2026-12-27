@@ -8,6 +8,7 @@ import html, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent
 LISTED = False
 SITE = "https://partgurus.com"
+PAGES = "https://shops.partgurus.com"
 e = html.escape
 
 CSS = """:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#fff;font:17px/1.65 Inter,system-ui,sans-serif}
@@ -66,12 +67,16 @@ def page(title, desc, body, data, image, root):
 
 
 def thumb(v):
-    return f"https://i.ytimg.com/vi/{v['yt']}/hqdefault.jpg"
+    return f"{PAGES}/{v['image']}" if v.get("image") else f"https://i.ytimg.com/vi/{v['yt']}/hqdefault.jpg"
+
+
+def embed(v):
+    return f"https://player.mux.com/{v['mux']}?accent-color=%23a3ff12" if v.get("mux") else f"https://www.youtube-nocookie.com/embed/{v['yt']}"
 
 
 def cards(videos, prefix):
     return '<div class="grid">' + "".join(
-        f'<a class="card" href="{prefix}{v["page"]}/"><img src="{thumb(v)}" alt="" loading="lazy"><b>{e(v["title"])}</b><small>{clock(v["seconds"])}</small></a>'
+        f'<a class="card" href="{prefix}{v["page"]}/"><img src="{(prefix or './') + '../../' + v['image'] if v.get('image') else thumb(v)}" alt="" loading="lazy"><b>{e(v["title"])}</b><small>{clock(v["seconds"])}</small></a>'
         for v in videos) + "</div>"
 
 
@@ -108,7 +113,7 @@ def shop_page(s, videos, qa):
 def video_page(s, v, videos, qa):
     parts = [f"""<p class="crumb"><a href="{SITE}/shops">Shops</a> / <a href="../">{e(s['name'])}</a></p>
 <h1>{e(v['title'])}</h1>
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/{v['yt']}" title="{e(v['title'])}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>"""]
+<iframe class="video" src="{embed(v)}" title="{e(v['title'])}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>"""]
     if v.get("note"):
         parts.append(f'<p class="note">{e(v["note"])}</p>')
     if v.get("problem"):
@@ -128,10 +133,14 @@ def video_page(s, v, videos, qa):
         parts.append(f'<h2>What\'s in the video, minute by minute</h2><ul class="times">{rows}</ul>')
     if v.get("transcript"):
         parts.append(f'<h2>Transcript</h2><p>{e(v["transcript"])}</p>')
-    parts.append(f'<h2>More from {e(s["name"])}</h2>' + cards([o for o in videos if o is not v], "../"))
+    others = [o for o in videos if o is not v]
+    if others:
+        parts.append(f'<h2>More from {e(s["name"])}</h2>' + cards(others, "../"))
+    else:
+        parts.append(f'<p style="margin-top:40px"><a href="../">See everything {e(s["name"])} does</a></p>')
     desc = short(v.get("summary") or f"{v['title']}. A video from {s['name']}, {s['card_blurb'][0].lower()}{s['card_blurb'][1:]}")
     obj = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": desc, "thumbnailUrl": thumb(v),
-           "duration": f"PT{v['seconds'] // 60}M{v['seconds'] % 60}S", "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['yt']}",
+           "duration": f"PT{v['seconds'] // 60}M{v['seconds'] % 60}S", "embedUrl": embed(v),
            "publisher": {"@type": "Organization", "name": "PartGurus", "url": SITE},
            "about": {"@type": "Organization", "name": s["name"], "url": s["website_url"]}}
     if v.get("transcript"):

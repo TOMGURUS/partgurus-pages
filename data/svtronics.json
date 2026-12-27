@@ -1,0 +1,95 @@
+{
+ "shop": {
+  "name": "SVTronics",
+  "slug": "svtronics",
+  "city": "Plano",
+  "state": "TX",
+  "year_founded": 1996,
+  "tagline": "PCB Assembly · Cable & Wire Harness · Engineering Services",
+  "card_blurb": "Located in Plano, TX, this facility assembles printed circuit boards on SMT lines with 3D inspection and X-ray, and builds cable and wire harnesses in house.",
+  "website_url": "https://svtronics.com/",
+  "phone": "888-559-3605",
+  "about": [
+   "SVTronics runs four business units from its Plano, Texas facility: electronics manufacturing services, military and aerospace systems, cable and wire harness assembly, and engineering services. SMT lines handle 01005 components, fine-pitch and high-count BGAs, with 3D solder paste inspection, 3D automated optical inspection and 3D X-ray behind every build. Buyers upload Gerber or ODB++ files and get an instant DFM/DFA report, automatic BOM sourcing and order tracking.",
+   "Services include PCB assembly, SMT assembly, through-hole assembly, cable and wire harness, systems integration, engineering services, PCB layout, in-circuit testing, flying probe testing and X-ray inspection."
+  ],
+  "processes": [
+   "PCB / Electronics Assembly",
+   "Cable / Wire Harness",
+   "Assembly",
+   "Product Design / Engineering"
+  ],
+  "materials": [],
+  "industries": [
+   "Aerospace",
+   "Defense",
+   "Medical",
+   "Automotive",
+   "Industrial"
+  ],
+  "certifications": [
+   "ISO 9001:2015 / AS9100",
+   "IATF 16949:2016",
+   "ISO 13485:2016",
+   "IPC-A-610",
+   "IPC/WHMA-A-620",
+   "IPC J-STD-001 with Space Addendum",
+   "IPC-7711/7721",
+   "ITAR Registered",
+   "CMMC Level 2",
+   "National Minority Supplier #DL03073"
+  ]
+ },
+ "videos": [
+  {
+   "mux": "QFSVFMrzM1BqNcV3RgYEgUYvkY8BYPmwLLP4BnQ011BY",
+   "image": "assets/svtronics-chris.jpg",
+   "page": "stop-searching",
+   "title": "Chris from SVTronics shows why you can stop searching",
+   "seconds": 277,
+   "qa": true
+  }
+ ],
+ "qa": [
+  [
+   "What PCB assembly services does SVTronics offer in Plano, Texas?",
+   "SVTronics runs SMT and through-hole PCB assembly, cable and wire harness assembly, systems integration and engineering services from its facility at 3465 Technology Dr in Plano, Texas. Production can be turnkey, full consignment or partial consignment."
+  ],
+  [
+   "What component sizes and package types can the Plano lines handle?",
+   "The SMT lines place 01005 components, fine-pitch and high-count BGAs, and Package on Package parts, with 3D solder paste inspection, 3D automated optical inspection and 3D X-ray used to verify the build."
+  ],
+  [
+   "What files do I need to send for a PCB assembly quote?",
+   "Send your Gerber or ODB++ design files together with your bill of materials. Uploading them starts an instant DFM/DFA check, automatic layer assignment and BOM sourcing."
+  ],
+  [
+   "Do you review my design before production starts?",
+   "Yes. Every upload gets an instant DFM/DFA check and report, so footprint, layer and component placement issues are flagged before boards are built."
+  ],
+  [
+   "Do you source the components, or do I supply them?",
+   "Either way works. SVTronics provides automatic BOM sourcing for turnkey builds, and also runs full consignment or partial consignment production when you supply some or all of the parts."
+  ],
+  [
+   "What testing and inspection do you perform on finished boards?",
+   "Testing includes 3D solder paste inspection, 3D automated optical inspection, 3D X-ray, functional testing, in-circuit testing and flying probe testing."
+  ],
+  [
+   "Which certifications does SVTronics hold?",
+   "ISO 9001:2015 / AS9100, IATF 16949:2016, ISO 13485:2016, IPC-A-610, IPC/WHMA-A-620, IPC J-STD-001 with Space Addendum, IPC-7711/7721, ITAR Registered, CMMC Level 2 and National Minority Supplier #DL03073."
+  ],
+  [
+   "Do you build cable and wire harnesses as well as circuit boards?",
+   "Yes. SVTronics builds military cables and harnesses, custom wiring harnesses, PCB-to-cable and board-to-board assemblies, and wire wrap backplanes for legacy locomotive applications, all in Plano, Texas."
+  ],
+  [
+   "What industries does the Plano facility serve?",
+   "The four business units cover electronics manufacturing services, military, aerospace and government systems including rugged tactical computing, cable and wire harness, and engineering services, with support for MIL, DO160e and TEMPEST integration."
+  ],
+  [
+   "What areas does SVTronics serve?",
+   "SVTronics serves customers within about 300 miles of Plano, Texas, covering the Dallas–Fort Worth metroplex, Austin, Houston and San Antonio in Texas, plus most of Oklahoma and Arkansas, northern and central Louisiana, southern Kansas and southwestern Missouri."
+  ]
+ ]
+}
