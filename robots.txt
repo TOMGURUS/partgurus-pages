@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shops.partgurus.com/sitemap.xml

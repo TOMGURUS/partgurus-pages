@@ -1,7 +1,8 @@
 """Turn data/<shop>.json into plain HTML pages: one per shop, one per video.
 
 Run: python3 build.py     (writes shops/<shop>/index.html and shops/<shop>/<video>/index.html)
-Set LISTED = True when the pages are ready for Google (the page maker reads it from here).
+LISTED = True lets Google list the pages (the page maker reads it from here).
+Every run also rewrites sitemap.xml with every page in shops/.
 
 The page maker in the PartGurus admin builds the same pages from base44/shared/shopPages.ts.
 Change both together, because each one rebuilds pages the other one made.
@@ -9,7 +10,7 @@ Change both together, because each one rebuilds pages the other one made.
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent
-LISTED = False
+LISTED = True
 SITE = "https://partgurus.com"
 PAGES = "https://shops.partgurus.com"
 e = html.escape
@@ -49,7 +50,7 @@ def faq(qa):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
 
 
-def page(title, desc, body, data, image, root):
+def page(title, desc, body, data, image, root, path):
     robots = "" if LISTED else '<meta name="robots" content="noindex">\n'
     ld = "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(d, ensure_ascii=False).replace("<", "\\u003c") for d in data)
     return f"""<!DOCTYPE html>
@@ -59,6 +60,7 @@ def page(title, desc, body, data, image, root):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{PAGES}/{path}">
 {robots}<meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{e(image)}">
@@ -126,7 +128,7 @@ def shop_page(s, videos, qa):
                 "address": keep({"@type": "PostalAddress", "addressLocality": s.get("city"), "addressRegion": s.get("state"), "addressCountry": "US"})})
     place = ", ".join(x for x in (s.get("city"), s.get("state")) if x)
     title = " | ".join(x for x in (s["name"], place, "PartGurus") if x)
-    return page(title, short(s["card_blurb"]), body, [biz, faq(qa)] if qa else [biz], thumb(videos[0]), "../../")
+    return page(title, short(s["card_blurb"]), body, [biz, faq(qa)] if qa else [biz], thumb(videos[0]), "../../", f"shops/{s['slug']}/")
 
 
 def video_page(s, v, videos, shop_qa):
@@ -167,7 +169,7 @@ def video_page(s, v, videos, shop_qa):
            "about": keep({"@type": "Organization", "name": s["name"], "url": s.get("website_url")}),
            "transcript": v.get("transcript")})
     name = v["title"] if s["name"] in v["title"] else f"{v['title']} | {s['name']}"
-    return page(f"{name} | PartGurus", desc, "\n".join(parts), [obj] + ([faq(qa)] if qa else []), thumb(v), "../../../")
+    return page(f"{name} | PartGurus", desc, "\n".join(parts), [obj] + ([faq(qa)] if qa else []), thumb(v), "../../../", f"shops/{s['slug']}/{v['page']}/")
 
 
 for f in sorted((ROOT / "data").glob("*.json")):
@@ -180,3 +182,7 @@ for f in sorted((ROOT / "data").glob("*.json")):
         (out / v["page"]).mkdir(exist_ok=True)
         (out / v["page"] / "index.html").write_text(video_page(s, v, videos, qa))
     print(s["name"], "1 company page,", len(videos), "video pages")
+
+paths = sorted(p.parent.relative_to(ROOT).as_posix() for p in (ROOT / "shops").rglob("index.html"))
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                  + "".join(f"<url><loc>{PAGES}/{p}/</loc></url>\n" for p in paths) + "</urlset>\n")
