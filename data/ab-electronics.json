@@ -1,0 +1,55 @@
+{
+ "shop": {
+  "name": "AB Electronics",
+  "slug": "ab-electronics",
+  "city": "Brookfield",
+  "state": "CT",
+  "year_founded": null,
+  "tagline": "Assembly · PCB / Electronics Assembly",
+  "card_blurb": "Provide comprehensive electronic assembly and PCB manufacturing services at this facility in Brookfield, CT.",
+  "website_url": "https://abelectronicsllc.com/",
+  "phone": "",
+  "about": [
+   "AB Electronics has been filmed on the shop floor by PartGurus across 1 tour in Brookfield, CT. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Assembly",
+   "PCB / Electronics Assembly"
+  ],
+  "materials": [],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "WXJTyoLK15g",
+   "page": "pc-boards-box-builds-harnesses-made-in-usa",
+   "title": "PC boards, Box Builds & Harnesses made in USA",
+   "seconds": 125,
+   "summary": "AB Electronics is a contract manufacturer based in Brookfield, Connecticut, specializing in the production of printed circuit boards, cable assemblies, and box builds. The company serves a diverse range of industries including electric vehicle charging infrastructure, marine, and motorcycle applications. They offer flexible engagement models, preferring full turnkey assembly while also accepting customer-supplied materials to accommodate various project needs. The supplier emphasizes proactive supply chain management, working to mitigate long lead times for components by looking ahead for their clients.",
+   "transcript": "We have the best customer service in the industry. If you call us, we're going to pick up the phone. We're going to be there. We're going to give you top level service and top level quality at a second tier price.\n\nHi, I'm Mitch from AB Electronics. We're located in Brookfield, Connecticut. We're a contract manufacturer of PC boards, cable assemblies, and box builds. Today we'd like to show you one of our customers that we're working on a project for. This is called the JuiceBar. It's a charging station. You're going to be seeing these all over the place, in parking lots, garages, gas stations, and they're coming out with a smaller version for your home.\n\nAB Electronics manufactures all the PC boards inside the box, and the design consulting firm puts this box together right in Oxford, Connecticut. We're very excited about charging industry, and we're seeing other applications from marine. Motorcycles is coming. Electric's coming, get ready.\n\nSo we do have a test department. We work with our customers closely. We'll do onboard testing and circuit testing, all to our customer specifications. We invested a lot of equipment lately in Koh Young. We have SPI inspection, we have AOI inspection. Pretty fully automated lines.\n\nWe work with all of our customers in different ways. Full turnkey assembly is preferred, but we also take customer-supplied material as needed. The industry right now, we're struggling with component lead times, so we try to look out for our customers as far as two years out. You're seeing 26 to 52-week lead times all the time on components.\n\nSo we are not a design firm. We do work with a lot of local design consultants. We work closely. We kind of hand pick based on what our customers' needs are, whether they're power, whether they're RF. We kind of lead them in the right direction to the right consultant for them."
+  }
+ ],
+ "qa": [
+  [
+   "Can you perform PCB and electronics assembly?",
+   "AB Electronics specializes in PCB and electronics assembly services. They provide these manufacturing capabilities from their facility located in Brookfield, CT."
+  ],
+  [
+   "Do you offer box build assembly services?",
+   "Yes, the shop provides box build services for electronic components. They have the capability to complete full assemblies including wiring harnesses and PC boards."
+  ],
+  [
+   "What types of cable and wire harness assemblies do you build?",
+   "AB Electronics performs custom cable and wire harness manufacturing. They focus on providing these integrated assembly services for electronic applications."
+  ],
+  [
+   "How should I submit my RFQ for electronics assembly?",
+   "You should submit your assembly documentation, including bill of materials and component specifications, to the shop. This information allows them to evaluate their capability to perform your specific electronics build."
+  ],
+  [
+   "Does the shop handle USA-based manufacturing for box builds?",
+   "Yes, AB Electronics operates out of Brookfield, Connecticut. They emphasize their ability to manufacture PC boards, box builds, and harnesses within the United States."
+  ]
+ ]
+}

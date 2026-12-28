@@ -1,0 +1,60 @@
+{
+ "shop": {
+  "name": "A.E. Machine",
+  "slug": "a-e-machine",
+  "city": "Cypress",
+  "state": "TX",
+  "year_founded": null,
+  "tagline": "CNC Turning · CNC Milling · CNC Machining",
+  "card_blurb": "Specialize in CNC milling and turning of nickel and Inconel parts at this facility in Cypress, TX.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "A.E. Machine has been filmed on the shop floor by PartGurus across 1 tour in Cypress, TX. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Turning",
+   "CNC Milling",
+   "CNC Machining",
+   "Assembly",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Nickel / Inconel"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "_iy-7goZ-sk",
+   "page": "precision-machined-parts",
+   "title": "Precision Machined Parts",
+   "seconds": 178,
+   "summary": "A.E. Machine specializes in the production of precision machine components for a diverse range of industries including aerospace, subsea, and media equipment. The facility handles low-volume production orders ranging from 5 to 1,500 pieces, with typical runs of 50 to 150 units. Capabilities include CNC milling with an envelope of 2 by 2 by 5 feet and turning on lathes up to 18 inches in diameter. The shop manages complex parts requiring multiple operations, working with specialized materials such as 718 Inconel and 17-4 PH 1150 stainless steel. They maintain tolerances of plus or minus half a thousandth in-house, with the ability to achieve tighter specifications through a network of vetted long-term partners. Quality and customer service are core focuses for the company. Every order undergoes a rigorous review process, and the shop provides comprehensive documentation including test reports, certifications, and material test reports to ensure specifications are met. Customers are supported by dedicated account managers accessible via direct lines, with quotes typically turned around in 24 hours. The supplier serves a global client base, shipping precision components throughout the United States and to regions including South America, Central America, Singapore, and Romania.",
+   "transcript": "We're known especially for quality. When you order a part from us, it's gonna be right, or if there's any deviation you're gonna know about it before it gets there, and your paperwork's going to be exactly the way you need it every single time. Documentation, certifications, MTRs, test reports that they're required, coating specifications that are signed off. There's a heavy review process before we do that.\n\nHi, I'm Brandon with A.E. Machine and we make precision machine components that fit your assembly exactly. We do precision machine components in low quantities, typically. Our typical orders, about 50 to 150 pieces. Would go as low as five piece orders and as high as 1,500 piece orders. The size range is about 18 inches in diameter on a lathe, on our biggest CNC, and then milling envelope about 2 feet by 2 feet by 5 feet.\n\nSo we ship to as far as Singapore, Romania, with South America a lot, and Central America, and then all over the US. We service a bunch of different industries, from a media company that does cameras and light fixtures for concerts, to an instrument mounting piece for subsea ROV. And these will go on hydraulic winches for the Coast Guard. And then downhole logging equipment and downhole tooling, to aerospace.\n\nThese two pieces are 718 Inconel, and it has to be tested all the way through. This is a valve stem with the machined hole all the way through. This is a load cell, and it's machined out of 17-4 double H1150 per customer's spec. There's multiple operations on these. We have a lot of milling after turning. Pretty detailed part.\n\nCustomer service is what really sets us apart. It's really easy to do business with us. You have a dedicated account manager at A.E. Machine that you'll have their cell phone number, their email address, their desk number, and we'll get back to you within minutes if we miss your call. Yeah, we can typically turn quotes around in 24 hours.\n\nIn-house we hold plus or minus half a thousandth, depending on the feature. If we send it out we can go even tighter than that. We have specialized vendors that we develop relationships with for the last 50 years of business, that if we have something that we can't handle, we know we can trust them, and they've been vetted on quality with their track record, which we can offer you a full range of services even if we don't do it in our building.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can you run Nickel or Inconel parts?",
+   "A.E. Machine works with nickel and Inconel materials. Their facility in Cypress, TX is configured for precision machining of these high-performance materials."
+  ],
+  [
+   "Do you offer CNC turning and milling?",
+   "The shop specializes in both CNC turning and CNC milling services. They provide these machining operations to support various precision component requirements."
+  ],
+  [
+   "What is included in your tooling and mold making services?",
+   "They perform tooling and mold making as part of their core machining capabilities. This allows them to assist with specialized production needs from their Texas shop floor."
+  ],
+  [
+   "What should I include in an RFQ for precision parts?",
+   "Submit your detailed blueprints and material specifications to get started. Providing these details allows the shop to match your requirements with their current CNC machining resources."
+  ],
+  [
+   "Are you able to manage assembly for machined parts?",
+   "A.E. Machine provides assembly services alongside their CNC machining and turning work. They manage these processes in-house to deliver finished parts for your procurement needs."
+  ]
+ ]
+}

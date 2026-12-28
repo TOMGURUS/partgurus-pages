@@ -1,0 +1,55 @@
+{
+ "shop": {
+  "name": "4B Plastics",
+  "slug": "4b-plastics",
+  "city": "Baton Rouge",
+  "state": "LA",
+  "year_founded": null,
+  "tagline": "CNC Machining · Injection Molding · Powder Metallurgy / Sintering",
+  "card_blurb": "Compression mold and machine PTFE (Teflon) and other plastic parts in Baton Rouge, LA.",
+  "website_url": "https://www.4bplasticsinc.com/",
+  "phone": "",
+  "about": [
+   "4B Plastics has been filmed on the shop floor by PartGurus across 1 tour in Baton Rouge, LA. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Machining",
+   "Injection Molding",
+   "Powder Metallurgy / Sintering",
+   "Foam Fabrication"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Foam",
+   "Polyethylene",
+   "PTFE / Teflon",
+   "Resin"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "iYDLOikpwqg",
+   "page": "teflon-compression-molders-of-larger-parts",
+   "title": "Teflon Compression Molders of larger parts",
+   "seconds": 238,
+   "summary": "4B Plastics is a specialized manufacturer focused on the compression molding of PTFE (Teflon) products primarily for the petrochemical industry. The facility operates as an all-in-one shop capable of handling large components, with the ability to machine plastic parts ranging from small rods up to forty-two inches and lengths reaching twenty feet. Beyond Teflon, the company provides CNC and manual machining services for various plastics including HDPE and UHMW. They guarantee a surface finish tolerance of two to five thousandths for their machined products, serving a diverse client base that includes over one thousand petrochemical plants as well as companies in the food grade industry. Production capabilities range from prototyping single units to high-volume runs of thousands of parts. The facility maintains in-house industrial ovens to bake molded products at high temperatures for extended periods. 4B Plastics emphasizes sustainability by recycling one hundred percent of its plastic waste, repurposing material scraps for use in oil additives and other industrial applications.",
+   "transcript": "Nationwide there are probably 20 shops that are an all-in-one operation. We're able to do the large stuff. Most of those other shops, they want to do a thousand pieces of small stuff. We can handle all of your big stuff.\n\nHi, Steven Braud with 4B Plastics here. We specialize in the compression molding of Teflon products for the petrochemical market. The first question is, is that injection molded? Answer is no. We compression mold from PTFE powder. So basically we're taking powder, putting it in a mold and compressing it 3,000, 4,000, 5,000 pounds, depending on the size of the piece, and then we put it in our industrial ovens and bake it on-site.\n\nWe bake all of our products at 760 degrees for anywhere from a day up to three days, depending on the thickness of the product. And when you bake Teflon, if you were to open the oven doors, it's crystal clear. You can see through it. It looks like a jelly.\n\nNow, we also machine all of the other plastics on the market, but Teflon is our main derivative for the petrochemical industry. Anything from small rods up to an inch all the way to 42 inches. We do CNC machining and manual machining. There are a lot of machine shops that are afraid to cut plastic. There's a little trick to getting it and getting a smooth surface.\n\nSo when it comes to the petrochemical world, finished product has to be [unclear] smooth, for two to five thousandths is what we guarantee, and that's with all the plastics that we machine, whether it be Teflon, HDPE, UHMW. We currently supply about 1,260 petrochemical plants nationwide.\n\nThis is actually a PEEK ball valve seat. It's been machined from a solid tube. Finished product has several angles, cut for relief on the backside. These are lantern rings. Any pump that you have has either a metal or a Teflon lantern ring in it. Holes allow fluid to circulate around the pump shaft, keeping it cool and lubricated.\n\nThis is a machined inline filter. So if you're mixing two chemicals together, this will actually slide into the end of a valve. This gets filtered. Eventually these get pulled out and cleaned, therefore you have no contaminants entering your finished product. And we've done these as long as twenty feet.\n\nAll of our waste, like this product here, once I finish cutting this piece, the flakes that come off of it is actually ground and recycled. That's one of the secret ingredients in Slick 50 oil treatment and other oil additives as well. If it's not used to make a rod or a tube, all of the waste goes in for recycling, 100%. So it's a fully recyclable product.\n\nThe food grade industry is starting to switch a little more to the Teflon. We do some drive gear products like you see here. This is actually for a food company, where the mashed peppers drops in, so it drives it out the end.\n\nThe ring packing, if you can see, this has a peak on one end and a trough on the other. In the ball valve world, the ball of the valve would sit into this ball valve seat. Where your stem is to turn the valve open and closed, you put packing in place and it's compressed with the bolts so that you don't have leakage up the stem, and it's still very smooth and you get a smooth rotation.\n\nAny Teflon needs you have in the business, we'd love to prototype your one-off or make thousands of parts for you. See us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can you run compression molding for PTFE parts?",
+   "4B Plastics specializes in Teflon compression molding for larger components. They have specific experience handling PTFE and other performance plastics."
+  ],
+  [
+   "Can you produce large foam parts?",
+   "The facility maintains capabilities for foam fabrication. They can accommodate projects requiring specific foam geometries and material properties."
+  ],
+  [
+   "What should I include in an RFQ for Teflon molding?",
+   "Include your part dimensions and material grade requirements in your request. Providing these details allows the shop to assess the feasibility of their compression molding process for your design."
+  ]
+ ]
+}

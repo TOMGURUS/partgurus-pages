@@ -1,0 +1,65 @@
+{
+ "shop": {
+  "name": "A.T. Wall Company",
+  "slug": "a-t-wall-company",
+  "city": "Warwick",
+  "state": "RI",
+  "year_founded": null,
+  "tagline": "Metal Stamping · Extrusion · Tube Fabrication",
+  "card_blurb": "Manufacture short runs of seamless cold drawn metal tubing in copper, brass, nickel alloys, stainless steel and precious metals in Warwick, RI.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "A.T. Wall Company has been filmed on the shop floor by PartGurus across 1 tour in Warwick, RI. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Metal Stamping",
+   "Extrusion",
+   "Tube Fabrication",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Copper",
+   "Brass",
+   "Bronze",
+   "Nickel / Inconel",
+   "Iron"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "GZomn1pvG8c",
+   "page": "metal-tubing",
+   "title": "Metal Tubing",
+   "seconds": 227,
+   "summary": "A.T. Wall Company specializes in the short run manufacturing of seamless cold drawn metal tubing. By drawing tubes over a mandrel and through a die, the company achieves tighter tolerances than extruded alternatives. The facility supports customers by utilizing existing tooling or developing new custom tooling to meet specific dimension requirements. They serve a variety of industries including the waveguide market, providing specialty shapes in materials ranging from copper, brass, and nickel alloys to stainless steel, cold rolled steel, and precious metals like silver and gold. Capacity allows for production runs ranging from 12 feet up to several thousand feet, with inner diameter capabilities spanning from one-quarter inch to four inches. The company works closely with medium-size distributors to source redraw stock, enabling them to provide niche dimensions and specialized shapes that are often unavailable through larger mills. Customers are invited to submit drawings for an evaluation of their project requirements and associated tooling costs.",
+   "transcript": "We pride ourselves in the custom shapes that we design for customers and provide to customers. All you have to do is send us a drawing, and our engineers will work on that with you, and we'll take a look and see if we may have some tooling that already is established, or we may provide new tooling to meet the requirements that you have and the dimensions that you need.\n\nHello, my name is David Pereira from the A.T. Wall Company. We are short run manufacturers of seamless metal tubing. Seamless metal tubing is a cold drawn tubing, drawn over a mandrel and through a die. The way we process the metal tubing gives you the advantages of tighter tolerances as compared to extruded metal tubing.\n\nAt A.T. Wall we can provide smaller quantities in a much quicker delivery turnaround time that customers need, whereas a mill or a larger run manufacturer would require much larger minimum run orders. We do that because we have great relationships with some of the medium-size distributors that enable us to get the larger size diameter tubing in the round shape, and it enables us to manufacture the dimensional sizes that you see here, as well as other specialty dimensions that customers may have and can't find anywhere else. We can provide those shapes and those smaller quantities.\n\nThe drawing process, for instance, starts out with a round tube and it gets drawn over a mandrel and through a die. So we'd actually pull this through on a [unclear] as opposed to pushing it through an extrusion.\n\nSome of the examples, we can provide some of the shapes and dimensions we provide: rectangular shapes, some square shapes. We've actually drawn tubing with this odd shaped form in the middle, just probably providing a die that fits this dimension, the plug fit this dimension, and this is very specialized for an individual customer that couldn't find this anywhere else.\n\nThis is actually a specialty drawn tube for the waveguide industry, and this was based on the particular type of frequency that they wanted to send. The signal was sent, the signal received, through this particular tubing. Generally this was done only in aluminum. We were able to provide this in copper.\n\nThere is a tooling charge. The tooling charge is normally minimal and normally fits within the customer's budget. We go from sizes from a quarter inch ID all the way up to, for instance, a 4 inch ID. Smallest run, 12 feet, 24 feet. They can produce large quantities as well, 1,000 feet, 2,000 feet. Wall thicknesses vary. We can provide just about any wall thicknesses out there. However, there are some limitations depending upon the availability of redraw stock for us. But we would love to see what kind of drawing you have. Generally speaking, we can hit just about anything customers need.\n\nThe materials that we provide at A.T. Wall run the gamut from copper alloys, brasses, nickel alloys, Kovar, Invar, stainless steel naturally, and cold rolled steel. We also provide precious metal tubing, silver, gold, and some of the other hard to find alloys. You would use silver in many cases because silver provides better conductivity than copper and also longer lasting durability. So there is a cost involved there, but the benefits outweigh the cost.\n\nSo if you have a need for metal tubing, cold drawn, seamless, rigid tubing, please contact us at A.T. Wall. We'd love to be your source. See us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Does A.T. Wall Company work with stainless steel for tube fabrication?",
+   "Yes, the shop processes stainless steel, as well as aluminum, copper, brass, bronze, and nickel alloys. They focus on metal tubing and fabrication services."
+  ],
+  [
+   "Can you handle custom extrusion for bronze or copper?",
+   "A.T. Wall Company performs extrusion and tube fabrication using a wide range of metals including copper and bronze. You can view their shop floor to see the equipment used for these materials."
+  ],
+  [
+   "Do you provide tooling for tube fabrication projects?",
+   "Yes, they provide tool and mold making services in-house. This capability supports their metal stamping and tube fabrication processes."
+  ],
+  [
+   "Do you hold certifications for your metal tube work?",
+   "Certifications are not stated in the shop profile. You should reach out directly to inquire about quality standards relevant to your specific application."
+  ],
+  [
+   "What should I include in an RFQ for metal tubing?",
+   "Specify the material grade, tube dimensions, and any secondary metal stamping or fabrication needs. Providing detailed prints will allow them to assess their tooling and process capabilities for your part."
+  ]
+ ]
+}
