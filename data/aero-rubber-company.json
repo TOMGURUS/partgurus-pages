@@ -1,0 +1,65 @@
+{
+ "shop": {
+  "name": "Aero Rubber Company",
+  "slug": "aero-rubber-company",
+  "city": "Tinley Park",
+  "state": "IL",
+  "year_founded": null,
+  "tagline": "Waterjet Cutting · Injection Molding · Extrusion",
+  "card_blurb": "This Illinois manufacturer molds, extrudes, die cuts and waterjet cuts high volume custom parts in rubber and silicone.",
+  "website_url": "https://www.aerorubber.com/",
+  "phone": "",
+  "about": [
+   "Aero Rubber Company has been filmed on the shop floor by PartGurus in IL. Browse the walkthrough for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Waterjet Cutting",
+   "Injection Molding",
+   "Extrusion",
+   "Foam Fabrication",
+   "Gaskets / Seals",
+   "Adhesives"
+  ],
+  "materials": [
+   "Steel",
+   "Rubber",
+   "Silicone",
+   "Foam",
+   "Plastic"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "l-XqXmjwUtY",
+   "page": "high-volume-quality-custom-molded-extruded-fabricated",
+   "title": "High Volume Quality custom molded, extruded & Fabricated Rubber Products | IL",
+   "seconds": 216,
+   "summary": "Aero Rubber Company operates an 85,000 square foot manufacturing facility with 50 employees specializing in high volume custom rubber parts. They offer molding, extrusion, and die-cutting services, working with a wide range of elastomers including silicone, EPDM, natural rubber, nitrile, and neoprene. Their capabilities include water jet cutting, steel rule die cutting, and rubber to metal bonding, with the capacity to handle thicknesses up to six inches for certain products. The supplier provides custom solutions for diverse industries such as oil and gas, military, automotive, athletic, and general hardware. The company distinguishes itself as a dedicated custom manufacturer rather than a prototype house, focusing on delivering parts produced to specific customer requirements. Their production processes involve both injection and transfer molding, as well as the application of pressure-sensitive adhesives. They emphasize personalized service and accessibility, ensuring that customers are able to reach staff directly without the use of automated systems.",
+   "transcript": "We like large volume. We're a custom volume manufacturer. We're not a prototype house. We're not a onesie-twosies. We like the quantity.\n\nHi, my name is John Hanley. I'm with Aero Rubber. We specialize in custom rubber parts. We mold, we extrude, we manufacture the sheets, and then we convert them into die-cut parts. Either silicone, EPDM, natural rubber, nitrile, neoprene, all elastomers. We can die-cut them into certain designs using a steel rule die, waterjet cutting and other fabrication means. We have about 50 employees in 85 thousand square foot manufacturing facility.\n\nWe can go up through a half inch. We can mold sheets that are inch, two inch, three inches. We die-cut and waterjet cut sheets into specific shapes for our customers. This would be a die cut part out of a thick piece of silicone sponge. We can also apply a pressure-sensitive adhesive to the back of it.\n\nThis is a die cut part for a flange gasket, more than likely for the gas or oil industry. The pressure-sensitive adhesive is meant to hold up the gasket in place till something else is applied to hold it.\n\nWe also do molded items. This particular item is molded for the military, where it's a dust protector for the ammunition clip, to keep sand and debris out of it. We also mold, these are bumpers for the back of industrial machines or trucks, or these can be applied to a building to prevent damage to the building. These particular items are molded for our coolers. We do these in black, but our customer asked us to do it in a variety of colors to match the plastic or the floor of the cooler.\n\nThe difference between transfer and injection molding is the rubber is actually in a semi liquid form where it's injected into the mold and then formed. This, a transfer mold, is open up the mold, put a block of rubber in there, close the mold, and it fills the entire cavity of the mold, and it's pressure and heat and time, and that comes out for a solid piece of rubber.\n\nThis is a variety of products that we do for our customers. These are molded items, all different shapes and sizes. Some of these parts are automotive, some exercise parts, some general hardware.\n\nThese are [unclear] products. This is a closed cell product. It's a foam. It's used in the athletic fields to prevent players from hitting a pole. We can go up to six inches. We can extrude it and cut the length to a customer's specified length. These are other various extrusions that we do for our customers.\n\nRubber to metal bonding is one of our specialties. All of these parts, our customer would supply us with the metal insert. This is also another rubber to metal bonding part, whereas it's actually used as a gripper for refuse companies picking up trash bags. This is an extrusion that we extrude to about eight feet long. It is used for the back of a fire truck. It'll lock the brakes as soon as it hits something. It saves the equipment from being damaged.\n\nWe're not a warehouse. We're a custom volume house. We'll manufacture to customer specifications. When you call Aero Rubber, you'll never ever get a voicemail.\n\nAnd other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Does Aero Rubber Company offer custom molded rubber products?",
+   "Yes, the shop provides custom injection molding and fabrication services. They specialize in high volume quality rubber products."
+  ],
+  [
+   "What materials does Aero Rubber Company work with?",
+   "The shop works with steel, rubber, silicone, foam, and plastic materials. These materials are used across their molding, extrusion, and fabrication processes."
+  ],
+  [
+   "Can you run waterjet cutting for custom parts here?",
+   "Yes, waterjet cutting is listed as a primary process at this facility. It is utilized alongside their capabilities in molding and foam fabrication."
+  ],
+  [
+   "Does this shop produce custom gaskets and seals?",
+   "Yes, the manufacturer creates custom gaskets and seals. These items are produced as part of their broader fabrication and rubber manufacturing services."
+  ],
+  [
+   "What should I include in an RFQ for high volume molded parts?",
+   "You should specify the required material, such as rubber, silicone, or plastic, and the intended process like injection molding or extrusion. Reviewing their tour videos will help you understand their high volume production capabilities."
+  ]
+ ]
+}

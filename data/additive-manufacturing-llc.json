@@ -1,0 +1,62 @@
+{
+ "shop": {
+  "name": "Additive Manufacturing LLC",
+  "slug": "additive-manufacturing-llc",
+  "city": "Las Vegas",
+  "state": "NV",
+  "year_founded": null,
+  "tagline": "Assembly · Injection Molding · Metal Casting",
+  "card_blurb": "Execute 3D printing, casting, and injection molding for aluminum and plastic components in Las Vegas, NV.",
+  "website_url": "https://additivemanufacturingllc.com/",
+  "phone": "",
+  "about": [
+   "Additive Manufacturing LLC has been filmed on the shop floor by PartGurus across 1 tour in Las Vegas, NV. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Assembly",
+   "Injection Molding",
+   "Metal Casting",
+   "3D Printing / Additive Manufacturing",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Aluminum",
+   "Nickel / Inconel",
+   "Plastic"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "TpaqHkocrNA",
+   "page": "3d-printing-up-to-production-for-metal-and-plastic-parts",
+   "title": "3D printing up to production for metal and plastic parts | Las Vegas NV",
+   "seconds": 265,
+   "summary": "Additive Manufacturing LLC functions as a complete resource for both custom plastic and metal manufacturing, supporting clients from initial concept and prototyping through to full production. Their capabilities include 3D printing, urethane casting, production mold tooling, and plastic injection molding. The facility handles a range of volumes from low-volume bridge tooling to production runs reaching up to one thousand units. They work with diverse materials such as Inconel 625 and various plastics, providing expert guidance on design for manufacturing to optimize cost and production timelines. Their services prioritize flexibility to meet specific budget requirements and project needs. The company distinguishes itself through a focus on rapid communication, including quick responses to RFQs and fast delivery times on parts. Their team provides comprehensive manufacturing support, acting as a singular resource for customers requiring consistent production for varied annual part quantities. By assisting with design optimization, they offer solutions that aim to reduce costs and shorten development cycles for complex geometries and urgent prototype assembly needs.",
+   "transcript": "We cover most all bases when it comes to custom plastic and metal manufacturing. We try to cover all the bases, help the customer from the first concept prototype, like, all the way up to their production.\n\nHi, I'm Gates Fraser with Additive Manufacturing. We're a complete 3D printing to full production manufacturing resource. What separates us from most others is that we try to cover the full scope of manufacturing, from prototypes to full production. So we manufacture 3D printed plastics and metals. We also carry you through to the mid volume production, and then we also cover high volume production, castings and production mold tooling.\n\nMost of our customers are looking for a shop that can provide them with excellent communication as far as from the first RFQ, a quick turnaround time on the quote, and to quick delivery on their parts. Also they're looking for excellent quality and of course good pricing.\n\nThese parts right here, some of them are injection molded, some of them are 3D printed metals, some of them are made in urethane casting. So depending on the customer's needs, we try to hit all over, find the exact right fit for the material, the quantity that they need, what fits their budget. And so, you know, we have various ways of being able to do that with our expert knowledge.\n\nSo this part right here, this is actually metal 3D printed on one of our EOS machines. This is made in Inconel 625, and this has a completely hollow core. So because of the way that the part was designed, we were actually able to print this without having any supports on the inside. So this part was something that may have been traditionally cast in the past. We're able to make this for a lower cost and a much quicker turnaround than how you might traditionally have to be able to make this. This is the type of part that we could make in a production volume as well. If you're looking for 50, 100, up to maybe a thousand parts, we could handle this type of volume. This process is perfect for something with this type of geometry.\n\nThey came to us with the design, and then they also wanted some help with what we thought would be the best way to be able to make the part. So after looking at a few different options, we landed on this, and we were able to help with reduction in the timeline that it took to make the part, and also is able to help with the overall, like, long term cost on being able to get it done.\n\nSo this part right here is a plastic injection molded part. There are some inserts installed into the part as well. This is something that we made for a customer that was looking for a bridge tool. So we were able to help them by first making a 3D printed prototype. After everything was able to check as far as, you know, the fit and all that, we moved into a low-volume tool made from aluminum, and we were able to make 5,000 of these parts, and we did it in about five weeks. And the customer is extremely happy with the quality, the timeline, the cost.\n\nSo this is a machined part out of RenShape. This is a prototype part that we were able to turn around in about 5 business days. The customer was in a pretty big pinch to be able to get something in their hand to complete a project, and we got this knocked out really quickly so they could finish the assembly and present it to their customer.\n\nSome of our customers, we handle all their manufacturing, whether it be fifty parts a year or five thousand parts a year, where they're like, one resource, we're doing all their production.\n\nSo what sets us apart from everyone else is just our understanding of how important customer service is. We know that especially in our business, everybody wants their parts quickly, they want someone to respond quickly, they want a quote quickly. We treat everybody as a priority.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Do you offer 3D printing for metal parts?",
+   "Yes, Additive Manufacturing LLC provides 3D printing and additive manufacturing services for metal and plastic parts. They have capability from prototyping through production."
+  ],
+  [
+   "What materials do you work with for additive manufacturing?",
+   "They work with aluminum, nickel or Inconel, and various plastics. These materials are processed using their 3D printing and additive manufacturing equipment."
+  ],
+  [
+   "Can you handle injection molding and mold making?",
+   "Yes, the shop offers injection molding and tooling or mold making services. These processes are integrated into their production capabilities alongside additive manufacturing."
+  ],
+  [
+   "Does your facility support metal casting?",
+   "In addition to additive manufacturing, they offer metal casting services. You can view their shop floor to see the equipment used for these diverse production methods."
+  ],
+  [
+   "How do I start an RFQ for an additive project?",
+   "Review their filmed tour to confirm their capability with your specific metal or plastic material. Once confirmed, you can send your project requirements for their assessment."
+  ]
+ ]
+}

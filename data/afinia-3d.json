@@ -1,0 +1,46 @@
+{
+ "shop": {
+  "name": "Afinia 3D",
+  "slug": "afinia-3d",
+  "city": "Chanhassen",
+  "state": "MN",
+  "year_founded": null,
+  "tagline": "Extrusion · 3D Printing / Additive Manufacturing · Tooling / Mold Making",
+  "card_blurb": "Afinia 3D makes desktop 3D printers for the prototyping, education and hobbyist markets in Chanhassen, MN.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Afinia 3D has been filmed on the shop floor by PartGurus across 1 tour in Chanhassen, MN. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Extrusion",
+   "3D Printing / Additive Manufacturing",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "ABS"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "RoXLsHJwmnE",
+   "page": "easiest-3d-printer-available",
+   "title": "Easiest 3D Printer Available",
+   "seconds": 210,
+   "summary": "Afinia 3D manufactures additive 3D printers designed for the prototyping, education, and hobbyist markets. Their systems utilize fused deposition modeling to extrude 1.75 millimeter ABS and PLA filaments at a resolution of two tenths of a millimeter. These desktop units are built to help users quickly produce test parts, check fits, and materialize designs from CAD files, with build envelopes limited to five and a half inches in each dimension. The machines arrive fully assembled, include proprietary software, and are engineered to be simple to repair in the field. The company distinguishes itself by providing full phone and email technical support to assist users with their printing process. By offering an accessible solution for initial design validation, Afinia 3D enables organizations to iterate on their concepts efficiently before moving to more expensive, high-end manufacturing or tooling processes.",
+   "transcript": "One of the great values that Afinia brings to the market is offering a printer that not only works, but is backed by a company that provides full phone and email technical support, so that you're not alone in your 3D printing adventure.\n\nI'm Aaron Pratt with Afinia, and we make 3D printers for the prototyping and education markets. This is a 3D plastics printer. It uses ABS plastic to make parts from design files. This is a $1,500 product. It comes out of the box fully assembled and ready to go. It includes a starter reel of filament and all the software you need to get. With a product like this, you can get started making test parts within a matter of minutes.\n\nSome of the things that they're doing is they're taking original designs and getting a feel for them. This was printed out in three pieces and assembled together from a design file from a CAD program, and it took only a few hours to go from a design to an actual part.\n\nThis is additive printing. This takes a 1.75 millimeter ABS filament and extrudes it down to two tenths of a millimeter. This is our filaments. It starts out about that big around, and when it goes through our extrusion nozzle it comes out at two tenths of a millimeter in diameter and lays it down in single layers. We also do PLA in addition to ABS, but ABS is by far the most popular plastic right now that we're working with.\n\nA lot of people are already using these products in the hobbyist market. One of the things that we're beginning to see is development in the prototyping market for a first fit product, where a lot of companies might have a more expensive machine, a more detailed machine available to them. That machine is under a lot of demand and expensive to operate, and for a first part, just to see if it works or fits, this is the way to go.\n\nWe're also seeing a lot of new interest in the science, technology, engineering and math programs of high schools, and in colleges for their design programs, because it's encouraging people to engage in the art of design when they get to touch and feel something that they made while they're still in school.\n\nThe machine itself is very simple. It has an extruder nozzle and a few stepper motors that move the product around. It's actually very simple to repair as well in the field.\n\nThe real beauty behind these machines lies in the software. We have very powerful software that's been leveraged down from a high end solution that allows a user to bring in a part, scale it, place it and begin printing it without taking a lot of extra steps, and it's very reliable. This part right here took about an hour and a half to print. Something like this took about four or five hours and has a lot of added detail to it.\n\nNo, I'm not an engineer. I'm a marketing guy, and I was up and using one within about a half an hour. This is a way to really materialize what's in your head, and I think it's a missing step that's out there right now. It's not going to replace full-scale manufacturing or tooling, but what it is going to do is allow you to do it more quickly and more cheaply, and to find your errors more quickly, and to get excited about the design.\n\nThere are some limitations. Our envelope is a little bit smaller. We can only print up to five and a half inches in each dimension, and our resolution is limited to two tenths of a millimeter, but for many applications that's sufficient for a first part or a test part.\n\nSo this is a $1,500 desktop printer. It puts printing on your desktop, in your office, at only fifteen hundred dollars, and gets you started making products in a matter of minutes.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Do you work with ABS plastic for 3D printed parts?",
+   "The shop works with ABS material for their additive manufacturing processes. You can utilize their printers for parts requiring this specific plastic."
+  ],
+  [
+   "What does your channel show about your extrusion capabilities?",
+   "The channel highlights their experience with 3D printing and additive manufacturing. You can view their floor to see how they integrate these technologies."
+  ]
+ ]
+}
