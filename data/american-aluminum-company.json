@@ -1,0 +1,60 @@
+{
+ "shop": {
+  "name": "American Aluminum Casting Co.",
+  "slug": "american-aluminum-company",
+  "city": "Irvington",
+  "state": "NJ",
+  "year_founded": null,
+  "tagline": "CNC Machining · Welding · Assembly",
+  "card_blurb": "This Irvington, NJ foundry makes heat treated aluminum castings by sand casting, permanent mold and die casting.",
+  "website_url": "https://www.americanalum.com/",
+  "phone": "",
+  "about": [
+   "American Aluminum Casting Co. has been filmed on the shop floor by PartGurus across 1 tour in Irvington, NJ. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Machining",
+   "Welding",
+   "Assembly",
+   "Injection Molding",
+   "Die Casting",
+   "Sand Casting",
+   "Permanent Mold Casting",
+   "Metal Casting",
+   "Heat Treating",
+   "Anodizing",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Steel",
+   "Aluminum",
+   "Iron"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "mCCC6_sJnlM",
+   "page": "sand-castings-die-castings-by-american-aluminum",
+   "title": "Sand Castings, Die Castings by American Aluminum",
+   "seconds": 214,
+   "summary": "American Aluminum Casting operates two facilities across one hundred and thirty six thousand square feet, specializing in aircraft quality heat treated aluminum castings. They provide sand casting, permanent mold, and high pressure die casting services to industries including aerospace, medical, lighting, transportation, farming, sports equipment, and elevators. The supplier can produce parts directly from drawings or through reverse engineering from existing samples, and they incorporate necessary draft and extra material on castings to facilitate subsequent machining and secondary operations. While they perform some in-house drilling and tapping, they coordinate with outsourced ISO certified machine shops to provide complete CNC machining services. The company focuses on manufacturing castings based on provided designs and offers an alternative to machining, fabricating, or weldments to help reduce costs for their customers.",
+   "transcript": "We made castings through all the major wars through the history of the United States, and then as the wars started to subside, we started to expand into the commercial.\n\nWelcome to American Aluminum Casting. My name is James Murray, and we provide aircraft quality heat treated castings. We are one hundred and thirty six thousand square feet. We have two facilities, one sand casting facility and a die casting and permanent mold facility.\n\nSand casting is a gravity-fed process in a sand mold. The tooling is inexpensive, and you can make a lot of sand castings for a good price. [unclear] also a permanent mold, which is a gravity-fed metal mold instead of a sand mold, and that's a little bit more expensive. You get a little bit of a better finish, and if you're not changing the design of a part, we recommend a permanent mold. And then there's also die casting, which is our third process. That is high injection molding. You get tighter tolerances, and you can do higher volume at a lower price.\n\nWe do some in-house machining, drilling and tapping, but we have outsourced ISO certified machine shops with CNC capabilities to complete this project. We now do medical, lighting, transportation, farming equipment, sports equipment, motorcycles, automobiles.\n\nThis is a mid-air refueling valve that American Aluminum casts for the aerospace industry. That is one piece that ultimately ends up in a complete assembly. As you notice, the cavities around here on the outside, if you want any kind of cavity inside your aluminum casting, we will create a core for that.\n\nThis is a low impact gear for the military. This gear is used to reel in fuel hoses on runways when they're refueling jets. It's a low impact, it's aluminum. Usually gears are made out of steel and iron, but this is a low impact, so we can make it out of aluminum, make it light. But this is cheaper than machining, and it's cheaper than fabricating, and cheaper than weldments. This will get a secondary operation, which is machining, and then may be anodized or painted, and then it'll be applied to the application.\n\nOne of the good things about American Aluminum is we can make parts from a drawing, a sample, which we could do reverse engineering and we wouldn't even need a drawing, and we apply the draft and extra material for machining.\n\nOne thing American Aluminum doesn't do is we don't design. The reason we don't do that is because ultimately, when the casting leaves the foundry, we don't know what they're gonna do with it. It could go into any application. They have to give us the design. We tell them if we can cast it, we put additional material on it for machining and secondary operations, and then they apply it to their final project.\n\nThis particular [unclear] that you see down here is an application for submarines. It's an aluminum cast impeller, and American Aluminum has been casting this impeller for many years for our customer, and then they take it to a secondary operation and they machine it.\n\nI'm sure everybody is familiar with something like this, or at one time in their life has stepped on one of these and rode one of these. This is an escalator plate. American Aluminum makes a lot of these for the elevator and escalator industries.\n\nIf you have a part that's machined, welded or fabricated, come and see me at American Aluminum Casting, and we could probably save you money. See us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can you run die casting projects at your facility?",
+   "American Aluminum Company provides die casting services as part of their metal casting capabilities. They offer these production methods alongside other casting techniques like sand casting."
+  ],
+  [
+   "What should I include in an RFQ for mold making?",
+   "You should specify your design requirements and material needs for your tooling and mold making project. American Aluminum Company maintains in-house capabilities for tool and mold creation to support your production."
+  ],
+  [
+   "Do you offer secondary services like heat treating or anodizing?",
+   "American Aluminum Company offers both heat treating and anodizing as part of their secondary service portfolio. These processes are available to finish your parts after the primary fabrication or casting is complete."
+  ]
+ ]
+}
