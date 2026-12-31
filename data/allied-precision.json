@@ -1,0 +1,69 @@
+{
+ "shop": {
+  "name": "Allied Precision",
+  "slug": "allied-precision",
+  "city": "Middletown",
+  "state": "DE",
+  "year_founded": null,
+  "tagline": "Swiss Machining · CNC Turning · CNC Milling",
+  "card_blurb": "Machine stainless steel and titanium components using Swiss and CNC methods at this facility in Middletown, DE.",
+  "website_url": "https://www.alliedprecisionusa.com/",
+  "phone": "",
+  "about": [
+   "Allied Precision has been filmed on the shop floor by PartGurus across 1 tour in Middletown, DE. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Swiss Machining",
+   "CNC Turning",
+   "CNC Milling",
+   "CNC Machining",
+   "Assembly",
+   "Composites / Prepregs",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Copper",
+   "Bronze",
+   "Titanium",
+   "Nylon",
+   "Acetal / Delrin",
+   "PTFE / Teflon"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "KWdXbXTr02w",
+   "page": "production-machining-of-any-materials",
+   "title": "Production Machining of Any Materials",
+   "seconds": 186,
+   "summary": "Allied Precision provides precision production machining services for a wide range of industries, including the medical, aerospace, and defense sectors. The facility is equipped with a versatile array of machinery, including horizontal and vertical mills, Swiss turn machines, and multi-axis multi-spindle equipment. A recent upgrade includes a ten-axis mill-turn machine, which allows for complex parts to be completed in a single operation, resulting in faster cycle times and lower costs for the customer. They handle production volumes ranging from single units to hundreds of thousands of pieces, accommodating parts as small as a thumbnail and as large as those requiring a forklift. Their manufacturing capabilities extend to various materials such as aluminum, stainless steel, titanium, beryllium copper, and various plastics and composites. The supplier is ISO 9001:2015 certified and demonstrates high-precision capabilities, maintaining tolerances as tight as plus or minus five tenths. Beyond standard machining, Allied Precision offers additional services including welding, assembly, reverse engineering, and design assistance to help customers modify or improve existing parts.",
+   "transcript": "I mean, the bottom line is we do what we need to do to satisfy our customers. So if you have a need for any precision production machine parts, Allied Precision should be your first call. We have been delivering supply chain excellence for over 30 years.\n\nHi, my name is Tim O'Neill from Allied Precision. We do precision production machining. We run the gamut: horizontal, vertical mills, we have Swiss turn, we have multi-axis, multi-spindle machines. Parts ranging from the size that will fit on your thumbnail to pieces that we have to use a forklift to load into the machine. Quantities one to hundreds of thousands. Diameters, 18 inches or so. Our biggest through bore is three inches. Really, there's not a part out there that we can't handle. We are ISO 2015.\n\nProbably the ten axis mill turn machine that we just put in last year, full ten. Basically, it allows us to take a part that generally would take three or four operations to finish, and we can do it in one operation. It comes out of the part complete, which means faster cycle times for us, which in turn is lower part price for the customer.\n\nHere's the part that we machine for the medical industry. Tolerances on this part are down to plus or minus five tenths. There's actually three pieces in this assembly. We make these pretty much constantly in the shop. It's a repeating order that continues to come all the time, and we machine, assemble and send them out.\n\nWe do aluminum, stainless, titanium, beryllium copper, cast 316, cast aluminum, bronze, Teflon, PTFE, Delrin, nylon, and we will also do plastics and composites. This is natural Delrin with stainless steel inserts in it. This is a particular assembly that we made. Four parts in this. It's a weldment, so this is three different aluminum parts that we weld together. This particular part is a material called polysulfone.\n\nDid you say Department of Defense? Well, we work with them too. Here's a part that we manufacture that is part of the landing gear of a helicopter. We machine it. This starts as a solid block of 316 stainless steel, and we machine it down to what you see here. Because machining, we can control the tolerances a lot better. When you're talking about helicopter landing gear, there is a strength issue involved, and that's why they want it machined out of a solid piece.\n\nSo here's a bigger piece that we machine, again, out of solid. This has to do with the camera and the defense system of aircraft.\n\nWe do light design. We'll reverse engineer if needed, or if you're looking to modify a part or add, you know, a feature to it, we can absolutely handle that for you.\n\nOur versatility sets us apart, the fact that we have everything from large turning to Swiss turning to large vertical mills. Honestly, we'll do whatever is out there. If you have a need for a machine part, Allied Precision should be your first call."
+  }
+ ],
+ "qa": [
+  [
+   "Is Allied Precision capable of Swiss machining?",
+   "Yes, Allied Precision specializes in Swiss machining services. This is a core part of their production machining capabilities for various materials."
+  ],
+  [
+   "What materials can Allied Precision machine for my project?",
+   "They work with stainless steel, aluminum, copper, bronze, titanium, nylon, acetal, and Teflon. Their facility is equipped to handle production machining for these specified materials."
+  ],
+  [
+   "Do they provide assembly or tooling services?",
+   "Yes, the shop offers assembly services and tool and mold making. These capabilities support their primary focus on CNC machining and turning."
+  ],
+  [
+   "Can they machine composite materials?",
+   "Yes, they include composites and prepregs in their list of manufacturing capabilities. You can evaluate their production methods by watching their shop tour."
+  ],
+  [
+   "What should I include in an RFQ for CNC parts?",
+   "Include your detailed drawings and your preferred material choices from their list of supported metals and plastics. Allied Precision demonstrates their production machining flow in their channel tour."
+  ]
+ ]
+}

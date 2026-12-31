@@ -1,0 +1,63 @@
+{
+ "shop": {
+  "name": "Aluma Graphics",
+  "slug": "aluma-graphics",
+  "city": "Wylie",
+  "state": "TX",
+  "year_founded": null,
+  "tagline": "Waterjet Cutting · CNC Machining · Anodizing",
+  "card_blurb": "This Wylie, TX facility offers waterjet cutting, CNC machining, and anodizing for stainless steel and aluminum materials.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Aluma Graphics has been filmed on the shop floor by PartGurus across 1 tour in Wylie, TX. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Waterjet Cutting",
+   "CNC Machining",
+   "Anodizing",
+   "Labels / Nameplates",
+   "Pad Printing / Screen Printing / Decorating"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Polycarbonate",
+   "Vinyl"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "ovH0i8zuAk0",
+   "page": "decals-and-control-panels",
+   "title": "Decals and Control Panels",
+   "seconds": 101,
+   "summary": "Aluma Graphics specializes in the manufacturing of labels, decals, nameplates, and control panels for a variety of industries. The facility provides both screen printing and digital printing services on materials including polycarbonate, polyesters, vinyl, stainless steel, and aluminum. They offer turnkey solutions by combining waterjet cutting, CNC punching, and custom printing to produce finished assemblies. The team handles production volumes ranging from prototypes to full production runs. Customers typically provide artwork files, though the shop maintains two artists on staff to assist with design requirements. The facility produces durable graphics for both indoor and outdoor applications, featuring capabilities for high-resolution digital imagery, graduated tones, barcodes, and unique identification labeling. They select substrates based on specific needs such as chemical or impact resistance.",
+   "transcript": "We screen print and digitally print on polycarbonate, polyesters, vinyl, stainless steel, aluminum and customer supplied parts. We do prototype quantities up to full production runs.\n\nHi, I'm Bill Smith with Aluma Graphics. We're manufacturer of labels, decals, nameplates and control panels. What I've got in the hand is an example of some of our manufacturing capabilities. We have a waterjet, so we can cut out a sub panel, CNC punch the holes on the back, have the black anodized, in the meantime make an overlay to go over the top of it with a serial number, and then apply them both together for a turnkey piece.\n\nExamples on our booth of manufacturing and printing on polycarbonate, polyesters, vinyl, stainless steel, aluminum, and a variety of different industries, indoor and outdoor products.\n\nThe actual graphics are mostly done by our customers. They provide the graphics through an Adobe Illustrator file, AutoCAD file, or in some cases we have two artists on staff that can do some art in our own facility. We can do graduated tones. We can do multi-colors. With digital printing we have full capability doing picture quality type work. Example would be here that we have on the top, that has picture with the balloons reflecting through on the back side. Of course serial numbers, bar codes, UID type labeling.\n\nDifferent substrates are required for different type of applications. A substrate, for example, in polycarbonate might be a front label that goes on the front panel. A vinyl label might be used for a serial number or barcode to go on the back side of the different type of products. If you need chemical resistancy, you might use polyester. If you need impact resistancy, then you might use polycarbonate.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can Aluma Graphics perform waterjet cutting for metal parts?",
+   "Aluma Graphics utilizes waterjet cutting as a primary service. They are capable of processing materials like stainless steel and aluminum using this technology."
+  ],
+  [
+   "What materials do you work with for CNC machining?",
+   "The shop performs CNC machining on materials such as stainless steel, aluminum, and polycarbonate. They select the appropriate material based on the design needs of the specific part."
+  ],
+  [
+   "Does Aluma Graphics offer anodizing services for aluminum components?",
+   "Yes, anodizing is a core service provided by the shop. This is often applied to aluminum parts to ensure proper surface finish and durability."
+  ],
+  [
+   "Can you manufacture custom labels or nameplates?",
+   "The shop specializes in the production of labels, nameplates, and control panels. They offer decoration services including pad printing and screen printing for these items."
+  ],
+  [
+   "What should I include in an RFQ for decals or panels?",
+   "You should include your design layout, material preference, and quantity requirements in your request. The shop demonstrates their expertise in decorating and machining on their channel, which can guide your design choices."
+  ]
+ ]
+}

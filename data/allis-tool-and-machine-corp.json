@@ -1,0 +1,64 @@
+{
+ "shop": {
+  "name": "Allis Tool & Machine Corp.",
+  "slug": "allis-tool-and-machine-corp",
+  "city": "Milwaukee",
+  "state": "WI",
+  "year_founded": null,
+  "tagline": "CNC Turning · CNC Milling · Wire EDM",
+  "card_blurb": "Located in Milwaukee, WI, this shop provides CNC turning, milling, and wire EDM for stainless steel and aluminum components.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Allis Tool & Machine Corp. has been filmed on the shop floor by PartGurus across 1 tour in Milwaukee, WI. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Turning",
+   "CNC Milling",
+   "Wire EDM",
+   "EDM",
+   "Grinding",
+   "CNC Machining",
+   "Die Casting",
+   "Metal Casting"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Copper",
+   "Brass",
+   "Bronze",
+   "Iron"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "5LVsIsrQzsc",
+   "page": "low-volume-machining-prototyping",
+   "title": "Low Volume Machining & Prototyping",
+   "seconds": 208,
+   "summary": "Allis Tool and Machine Corp is a facility specializing in low volume precision machining, prototypes, and short run applications. They serve a diverse range of industries, including the aerospace and medical sectors. Their manufacturing expertise covers a variety of materials such as brass, bronze, copper, aluminum, stainless steel, and exotic options like Invar. The team is capable of handling parts up to twenty six thousand pounds and utilizes processes including drilling, tapping, reaming, and 3D machining. The shop operates two shifts with a staff of approximately forty employees. Quality assurance is a priority for the supplier, and they are ISO certified, providing customers with necessary documentation and inspection reports to meet precise tolerancing requirements. They focus on customer needs by providing hands on prototyping support to help clients transition designs toward full production phases like die casting.",
+   "transcript": "You're expecting the full package, which we can offer. What makes us different is just the fact that we've been around for over 60 years, we've got the know-how, and the customer comes first.\n\nI'm Dean King with Allis Tool and Machine. Our capabilities are, we do low volume precision machining, up to twenty six thousand pounds. Right now, presently, about forty employees. We run two shifts.\n\nThey expect the machining to be correct, but they also need the documentation, they need the inspection reports, that type of stuff. Which, we are ISO. We can produce all of that for them.\n\nFor instance, prototypes. We'll do prototypes like this for a customer. A little heavy too, but it is aluminum, and as you see, this was machined also out of a billet. As far as for prototyping, would be all of the machining, all of the drilling, the tapping, the reaming.\n\nThis one here is for the aerospace industry. Just the tolerancing on it was unreal, very precise, which, that's our capabilities. We can do that very easily. Well, we've done a lot of business in the aerospace industry in the past, and just happened to be one of the prototypes, new product that they came out with, and approached us and asked us if we could do it, and not a problem.\n\nThis here was a prototype for a customer. That first generation, it was a solid billet that we machined this out of, solid piece of aluminum, and as you can see, all the tool path marks in here. They wanted something that they can hold in their hand, and then it goes to the next step, to the die casters, and then it's a production part. But this here was something they needed as a prototype to make sure it's going to work. You need something to work from, and they can work from this part and then go into the die casting field.\n\nThis part here was for a customer of ours. Also was a prototype. It's machined out of a solid piece of material, and they put little light sensors in each one of the cutouts, and for imaging. And then we get everything going on this part of it for prototypes, and then pass it along to them, because we're not a production house.\n\nThis one here now is for the medical field, and what it is, it's a 3D machining, and what it is is for an infant cradle. In other words, it's mounted, and the infant's head would go in here as they're doing surgery, or whatever they might be doing on the infant.\n\nCome to us and we can help you with any of your prototyping needs or your short run applications that you're looking for. All different types of material, from the brass, the bronze, the copper, aluminum, stainless, a little bit of everything. We machine them all. Even to the exotic materials like Invar, materials like that. Not a problem.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "What metals does Allis Tool & Machine work with for machining?",
+   "Allis Tool & Machine works with a variety of materials including stainless steel, aluminum, copper, brass, bronze, and iron. These materials are used across their CNC and machining services."
+  ],
+  [
+   "Can you run low volume prototyping at this shop?",
+   "Yes, Allis Tool & Machine specializes in low volume machining and prototyping. Their tour in Milwaukee demonstrates these capabilities."
+  ],
+  [
+   "Do you offer wire EDM and grinding services?",
+   "Yes, Allis Tool & Machine provides both wire EDM and grinding services. They also perform CNC turning, CNC milling, and general CNC machining."
+  ],
+  [
+   "What should I include in an RFQ for low volume machining?",
+   "You should include your CAD models and define the required material from their list, which includes various steels and non-ferrous metals. Please specify if your project requires prototyping or specific machining processes like EDM."
+  ]
+ ]
+}

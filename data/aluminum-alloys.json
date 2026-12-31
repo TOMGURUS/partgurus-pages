@@ -1,0 +1,61 @@
+{
+ "shop": {
+  "name": "Aluminum Alloys",
+  "slug": "aluminum-alloys",
+  "city": "Reading",
+  "state": "PA",
+  "year_founded": null,
+  "tagline": "CNC Machining · Sand Casting · Metal Casting",
+  "card_blurb": "Operating in Reading, PA, this facility utilizes CNC machining, sand casting, and metal casting to process aluminum.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Aluminum Alloys has been filmed on the shop floor by PartGurus across 1 tour in Reading, PA. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Machining",
+   "Sand Casting",
+   "Metal Casting",
+   "Powder Coating",
+   "Plating / Finishing",
+   "Painting"
+  ],
+  "materials": [
+   "Aluminum"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "fhA6zGVw-gs",
+   "page": "small-medium-large-aluminum-sand-casting-supplier",
+   "title": "Small Medium Large Aluminum Sand Casting Supplier",
+   "seconds": 191,
+   "summary": "Aluminum Alloys specializes in producing aluminum sand castings using the green sand mold process. The facility operates three distinct production lines to accommodate various part sizes, ranging from small components weighing one pound up to large castings of 2,000 pounds. They serve a diverse range of industries including marine, medical equipment, electrical power, food processing, automotive, and heavy machinery. The foundry provides services for production runs starting as low as 10 to 25 pieces up to 10,000 pieces. They accept 3D files in almost any format and offer assistance in redesigning parts from fabrications or weldments into more economical castings. Beyond casting, the company provides in-house secondary machining services and coordinates outsourcing for painting, powder coating, and plating through local partners. The team emphasizes a collaborative approach with customers, offering on-site support and direct engineering discussions to resolve manufacturing challenges.",
+   "transcript": "Our foundry actually operates as three foundries in one. Smaller parts are done on our fully automatic molding lines, medium-sized parts are produced on our Rota-Lift or semi-automatic lines, and larger parts are produced on our floor molding process.\n\nHi, I'm Mark Watson with Aluminum Alloys. We're a producer of aluminum sand castings using the green sand mold process. Green sand is taking a master pattern, which is a replica of the part, packing sand around it, removing that master pattern, then pouring metal into that sand mold. Can be a low run, as 10 or 25 pieces, up to 10,000 pieces.\n\nWe do parts that go in the marine industry, such as this propeller. We also get involved heavily in medical equipment, diagnostic equipment, the electrical power industry, any type of large machinery, food processing machinery. It's quite a variety of what we can do in the markets we can serve.\n\nThis particular part showing you here is used in bowling alleys in the pin setting equipment. This is machined by our customer actually, but we also do machining ourselves in house.\n\nThis particular part is used in a transmission in automotive, and we were very instrumental in helping our customer design this part into a casting. A lot of parts may be designed as a fabrication or a weldment, and we can help the customer change that into a casting to get the most economical use out of the process.\n\nWe can do secondary machining at our facility, but we also have outsourcing for painting and powder coating, plating. We have a number of local sources that we can use if required.\n\nThese are used usually for heat dispersement, having the fins on. Particularly electrical motors, where you're generating a lot of heat, this can help dissipate the heat from the motor itself. We range in size from something this small, which is a pound or so, up to parts 50, 100, up to 2,000 lb.\n\nWe produce a cold set sand core to produce these fins, and then the sand core is removed after the casting is completed. This is a light base for some residential lighting. This is a cover that's used in a large gas meter. You might recognize this: we produce the mold that makes these snack treats.\n\nWe can produce parts directly from your 3D files in almost any format that you have. We provide casting, machining and any type of secondary operations that you might need.\n\nBuy from us, a location that we can be there if there's a problem, discuss things with engineers. We can go to our customer's location when required. And you know it's American made, you know the quality. So when you need aluminum castings competitively priced, please give us a call, Aluminum Alloys.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can you run small and large aluminum sand castings?",
+   "The shop specializes in aluminum sand casting and accommodates projects of various sizes. They demonstrate their casting capabilities in their facility tour located in Reading, PA."
+  ],
+  [
+   "Do you offer finishing for aluminum castings?",
+   "Yes, they provide powder coating, plating, and painting as part of their metal finishing services. These operations allow them to provide fully processed castings ready for final use."
+  ],
+  [
+   "What materials do you work with for casting?",
+   "The shop works exclusively with aluminum for their sand casting and metal casting operations. They are equipped to handle various aluminum casting needs as detailed in their shop walkthrough."
+  ],
+  [
+   "What should I include in an RFQ for aluminum parts?",
+   "Provide your technical drawings and specify any required surface finishing like powder coating or painting. This helps the shop evaluate the best casting approach for your specific component."
+  ],
+  [
+   "Do you perform CNC machining after casting?",
+   "They offer CNC machining services to finish their sand cast parts. This allows for a streamlined production flow from the initial casting stage to the final machined product."
+  ]
+ ]
+}

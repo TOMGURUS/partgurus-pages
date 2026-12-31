@@ -1,0 +1,68 @@
+{
+ "shop": {
+  "name": "Ajax Metal Forming Solutions",
+  "slug": "ajax-metal-forming-solutions",
+  "city": "Fridley",
+  "state": "MN",
+  "year_founded": null,
+  "tagline": "Progressive Die Stamping · Metal Stamping · Sheet Metal Fabrication",
+  "card_blurb": "Fabricate stainless steel and aluminum parts using progressive stamping, laser cutting, and welding in Fridley, MN.",
+  "website_url": "https://ajaxmfs.com/",
+  "phone": "",
+  "about": [
+   "Ajax Metal Forming Solutions has been filmed on the shop floor by PartGurus across 1 tour in Fridley, MN. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Progressive Die Stamping",
+   "Metal Stamping",
+   "Sheet Metal Fabrication",
+   "Laser Cutting",
+   "CNC Machining",
+   "Welding",
+   "Automation / Custom Machinery",
+   "Product Design / Engineering",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Copper",
+   "Brass",
+   "Bronze"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "4CTKnK1KUdo",
+   "page": "progressive-die-laser-cutting",
+   "title": "Progressive die & laser cutting",
+   "seconds": 239,
+   "summary": "Ajax Metal Forming Solutions operates a 70,000 square foot facility staffed by over 70 employees. The company specializes in precision metal forming, progressive stamping, and metal fabrication. Their stamping capabilities include bed sizes ranging from 49 to 72 inches and up to 220 tons, featuring servo presses that allow for dwell and stroke adjustments to improve efficiency. They handle material gauges from 0.08 to 7 gauge and offer in-house engineering support to transition parts from prototype or moderate volume hand transfer work to high-volume progressive die production. This video shows how they integrate features like tapped holes directly into the stamping process to reduce costs. For metal fabrication, the supplier utilizes fiber optic lasers capable of cutting various metals including stainless steel, aluminum, copper, brass, and bronze. Their equipment list includes CNC turret presses and five-axis brake presses to handle complex shapes, ranging from one-off prototypes to revised designs. The facility also focuses on building custom automation in-house, such as specialized spot welding machines, to lower production costs for their customers. The company emphasizes a low-turnover workforce to ensure consistent talent and quality.",
+   "transcript": "Purchasing professionals and engineers, they're always looking for cost out opportunities, ways that they can make their parts better, cheaper, faster. But what's really important is that we build and maintain the best talent, [unclear] the brainpower.\n\nHi, I'm Don Wellman from Ajax Metal Forming Solutions. We're experts at precision metal forming, progressive stamping and metal fabrication. 70,000 square feet is our facility, over 70 employees and always growing.\n\nWith progressive metal stamping, we do everything from moderate sized stampings to somewhat large. And this particular part actually has tapped features inside of it that happens while it's being stamped, so really we're bringing a lot of value to a low cost part. Typical gauges ranging anywhere from 0.08 to 7 gauge material. Our bed sizes are 49 inch to 72 inch, 220 ton with servo capability. Servo press can stop halfway through. It can dwell, it can double tap a part, it can shorten the stroke, basically adding value, making it much more efficient.\n\nSo progressive parts typically are found to be higher volume. Oftentimes we'll help a company develop their new product in a fabrication standpoint, prototype it. Sometimes, even if the volume is moderate, we'll do a hand transfer type work. And then when we can really see where the volume of the part is, then we talk to our customers about designing, engineering, how we're gonna create this part much lower cost at a higher volume.\n\nHow do you know if your part qualifies to become a progressive die? You got to give us a call. We'll help you figure it out.\n\nWhat you're looking at here is a compound formed skin for a power generation unit. This is something we helped our customer prototype into the shape. It's complex stamping. It has several different methods in order to produce a shape like this. So this one has press brake features in it, as well as certain things that can really only be done with the stamping.\n\nSo with our fabrication, we run a lot of stuff right through a fiber optic laser. Fiber optic laser, if you're not aware, can pretty much run all metals: stainless steel, aluminum, copper, brass, bronze, polished stainless. Pretty unlimited there. So this is a 3/8 inch stainless steel plate that's cut on our fiber optic laser, and it's actually produced as a baffle plate for one of our customers. Our fiber optic laser cuts the shapes. We finish the ends off to make sure it's deburred and cleaned edges.\n\nWe also run CNC turret presses. You can add tooling function to that, where you're doing some bending, doing some shaping while you're cutting. And then, of course, you know, to finish the shape off, you take the CNC turret part and then you take it to a five axis brake press and you make your complex shape.\n\nYou can make anything from a one-off piece and then change it multiple times, for instance, like you said, prototyping, or you're making revision changes before you want to talk high-volume progressive tool.\n\nSo here's an example of smart engineering, building automation that we do in-house to help our customers save cost. What you're looking at here is a spot welding machine that's been designed. What it does is it oscillates back and forth the component. This air cylinder introduces a weld tab, and a pilot comes up from underneath, locates that piece and welds it in place. And this one's fully automated, lights out, so that nobody would have to do this one piece at a time. Saves a lot of money.\n\nOur employees know that we take care of them. We really mean business about who we hire. Why that's important to our customers is having that talent that isn't going to come and go and have that turnover is priceless.\n\nOther quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Can you run progressive die stamping for high-volume parts?",
+   "Ajax Metal Forming Solutions utilizes progressive die stamping for metal component production. They combine this with laser cutting and sheet metal fabrication capabilities."
+  ],
+  [
+   "Do you hold in-house tooling and design capabilities?",
+   "Yes, the shop performs its own product design, engineering, and tooling or mold making. These services allow them to manage the full manufacturing cycle for metal components."
+  ],
+  [
+   "What metals do you work with for stampings?",
+   "The shop processes various metals including stainless steel, aluminum, copper, brass, and bronze. They use these materials across their stamping and laser cutting operations."
+  ],
+  [
+   "Do you offer secondary welding and assembly services?",
+   "Ajax Metal Forming Solutions provides welding and automation services alongside their primary metal forming. This supports the production of completed assemblies."
+  ],
+  [
+   "What should I include in an RFQ for stampings?",
+   "Provide your part drawings, material specifications, and volume requirements for your metal stampings. Mentioning any needs for secondary welding or assembly will help them plan your production."
+  ]
+ ]
+}

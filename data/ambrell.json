@@ -1,0 +1,55 @@
+{
+ "shop": {
+  "name": "Ambrell",
+  "slug": "ambrell",
+  "city": "Rochester",
+  "state": "NY",
+  "year_founded": null,
+  "tagline": "Welding · Metal Casting · Forging",
+  "card_blurb": "Ambrell designs and builds induction heating systems for brazing, shrink fitting, soldering, preheating and metal-to-plastic insertion in Rochester, NY.",
+  "website_url": "https://www.ambrell.com/",
+  "phone": "",
+  "about": [
+   "Ambrell has been filmed by PartGurus. Browse the videos for capability, process and application evidence before you send a quote request."
+  ],
+  "processes": [
+   "Welding",
+   "Metal Casting",
+   "Forging",
+   "Heat Treating",
+   "Fasteners",
+   "Adhesives"
+  ],
+  "materials": [
+   "Steel",
+   "Aluminum",
+   "Plastic",
+   "Copper",
+   "Titanium"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "zMQLquI1fFU",
+   "page": "induction-heating-systems-precise-flameless-non-contact",
+   "title": "Induction Heating Systems - Precise, Flameless, Non-Contact Heating",
+   "seconds": 212
+  },
+  {
+   "yt": "C20lmU8TxWE",
+   "page": "way-more-than-just-induction-heat-hardening",
+   "title": "Way more than JUST Induction Heat Hardening",
+   "seconds": 193,
+   "summary": "Ambrell specializes in the design and engineering of induction heating systems for a wide variety of industrial applications. Beyond induction hardening, the company provides equipment for processes including brazing, shrink fitting, metal to plastic insertion, preheating for welding, and soldering. Their systems utilize specialized, application-specific coils and offer precise temperature control through tools like infrared pyrometers, thermocouples, and PID control loops, capable of maintaining tolerances within five degrees. The supplier serves global markets, maintaining an installed base of over 15,000 units across 50 countries. Their equipment handles a diverse range of part sizes, from small components to large bridge gears measuring a meter in diameter and pipes reaching 26 feet in length. By focusing on repeatability and energy efficiency, Ambrell designs and manufactures these heating solutions to be integrated directly into customer production processes.",
+   "transcript": "Yeah, so we make induction systems. We design, we engineer and design the systems to meet your process needs.\n\nInitially, when I pull someone from the aisle that's walking down, they say, \"We don't do induction hardening.\" And I said, \"We don't focus on induction hardening either. Let's show you some of these other applications. Let's talk about metal plastic. Let's talk about shrink fitting. Let's talk about brazing. Let's talk about preheating for welding.\" There are a lot of applications that people don't normally think about.\n\nHi, I'm Justin from Ambrell. We specialize in induction heating solutions.\n\nSo I have a steel tube that I'll place inside the coil. The steel tube will turn to cherry red, and this would be an example of how you would heat the part. So you're evaporating water, and you see a nice glow on the tube. So local that that was cherry red, and I can touch it right there.\n\nSo induction heating is a technology that applies heat to a metal for joining, forming, soldering, shrink fitting, many different applications [unclear] use a torch or an oven. So we have specialized coils that are specific to the application and process to give you the heat in the area that you need it. So this is very repeatable, precise, energy efficient form of heating.\n\nSo here's a metal plastic insertion application. So typically you get into your car, you never think about a car door handle, but it's plastic. How do you screw a screw into plastic? So you would take the metal insert, you would insert it into the coil, heat it to the desired temperature in a few seconds, and then swage it, insert it into the plastic door handle.\n\nSo how do you make a bond between a plastic tube and the top, between the plastic cap? You take an aluminum foil, you put inside the cap, you screw it on, put it into an induction coil, you heat it. It heats up the adhesive, bonds the aluminum foil to the tube, and you have a completed process all within seconds.\n\nSo it's very precise and controlled. You can use PID control loops, you can use infrared pyrometers, thermocouples, whatever kind of process input variable you need to measure temperature. But you can be within plus or minus five degrees.\n\nSo some of the larger applications for induction heating are for large growing crystals. We'll heat crucibles that are a foot and a half diameter and three feet tall. We've done large bridge gears that are a meter in diameter, a foot tall. So there are a lot of large applications. We've heated pipes that are 26 feet long, about [unclear] inch diameter.\n\nToday we are producing equipment that goes into 50 different countries, and we have an installed base of greater than 15,000 units worldwide. We design and manufacture the equipment so that you can purchase the systems and implement into your process.\n\nPlease support us so we can make more videos to support American manufacturer. Smash the like button and subscribe. Thanks."
+  }
+ ],
+ "qa": [
+  [
+   "Do you hold certifications for your induction heating equipment?",
+   "The provided shop information does not list specific certifications. You should contact the shop directly regarding their compliance or performance standards for your project."
+  ]
+ ]
+}
