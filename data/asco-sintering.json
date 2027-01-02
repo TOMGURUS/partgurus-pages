@@ -1,0 +1,59 @@
+{
+ "shop": {
+  "name": "ASCO Sintering",
+  "slug": "asco-sintering",
+  "city": "Commerce",
+  "state": "CA",
+  "year_founded": null,
+  "tagline": "CNC Machining · Heat Treating · Plating / Finishing",
+  "card_blurb": "This Commerce, CA contract manufacturer makes powder metal parts on 19 presses from 6 to 220 tons, including multi-level and copper infiltrated parts.",
+  "website_url": "https://www.ascosintering.com/",
+  "phone": "",
+  "about": [
+   "ASCO Sintering has been filmed on the shop floor by PartGurus across 1 tour in Commerce, CA. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Machining",
+   "Heat Treating",
+   "Plating / Finishing",
+   "Powder Metallurgy / Sintering",
+   "Automation / Custom Machinery",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Copper",
+   "Brass",
+   "Resin"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "T67cwyVuF1k",
+   "page": "less-scrap-repeatability-lower-cost-powder-metallurgy",
+   "title": "Less Scrap, Repeatability & Lower Cost - Powder Metallurgy",
+   "seconds": 257,
+   "summary": "ASCO Sintering operates as a contract manufacturer specializing in powder metal components. The facility houses 19 presses ranging from 6 to 220 tons, enabling the production of complex, multi-level parts in a single pressing motion. The company focuses on challenging projects that require high repeatability, with an ideal production volume starting at 5,000 pieces and a sweet spot of 15,000 units and above. Their capabilities include copper infiltration to enhance density, strength, and durability for secondary machining or plating, as well as handling specialized materials like non-shrink brass.",
+   "transcript": "Why would we use powder metal? Our answer is less scrap and a part that's very affordable. I mean, it's an affordable part after you pay for your tooling. You got a repeatability, part one, the part 500 are all the same going on through.\n\nHey, I'm Joe Forensic. I'm with ASCO Sintering Company. We're a contract manufacturer of powder metal parts. On powder metal, 5,000 is a good starting point for us. The sweet spot is 15,000 and up. That way the tool's paid for. We like the hard stuff. We're not the guys to set up and spit out widgets. You can go anywhere and get PM guys like [unclear]. We like parts that are multi-leveled. This part in particular has seven levels to it. We do this all in one go. So to us, this is a great part. We will do this at one time, come out, go through the furnace, good to go. The setup is the cost in a PM part. 19 presses in our building that range from 6 tons to 220 tons, press it in up and down motion.\n\nThis is a gear carrier used in a motor for a surgical instrument. It's a triple stack up, which means three of these on top of each other for gear reduction. It was made before with these posts pressed on. We have made this in one motion. Good tool design and material, we were able to give the customer a good cost savings. This part won MPIF part of the year in 2013.\n\nThis part is used in a snow blower. It is compacted in one go and has secondary operation for the hole that goes in the side. This part is copper infiltrated, and it's a very good, sturdy part. [unclear] a machine part. Powder metal is porous. So press this part to, say, a 6.4 density. You add copper to it when it goes through the furnace, it becomes 6.8, 6.9 density. So it becomes a much stronger, durable part. There's two ways to infiltrate a PM part. It's with copper or it's with resin. Well, it's good for plating, machining. So you need to, you know, you need to have that if you're going to machine, because it will chip away.\n\nThis part is non-shrink brass. This is in the fuzing for a forty millimeter round for the Army. So it comes in low velocity and high velocity. Low velocity is a practice round, high velocity is what their soldiers were using. We actually have a hole that we have to drill at a 45 degree angle through the part, and it cannot have a burr in it. That's a very difficult thing to do there, but we found an excellent working partner. We're able to do that.\n\nThe customer buys bar stock that's gear related already. They cut it, they hone it out, they put the hole in, they put these holes in. There you go. We compact that all in one step, put it in the furnace, there's the part.\n\nThis part is used in the military again, as a braking system. When they want to practice firing at planes, they drag a drone behind an aircraft. This is a braking system that brakes the cable at five thousand yards, [unclear], so they're able to do target practice at the plane behind.\n\nKanban, just in time, VMI, vendor managed inventory, we do all that. I mean, there's a lot of times we've just completely bailed customers out by having extra on the shelf. And, hey, we're out, oh my God, can you send me some? Well, just so happens we have some on the shelf. And we take that as what's called ASCO managed inventory. That's on us. So we have that on the shelf. So if you buy or don't buy, that's our risk.\n\nWe like to be there in the beginning with you to develop your part and to feel that, you know, we're always looking for the best interest of the customer.\n\nSee us and other quality suppliers."
+  }
+ ],
+ "qa": [
+  [
+   "What are the benefits of your powder metallurgy process?",
+   "ASCO Sintering focuses on powder metallurgy to reduce scrap and improve repeatability. This process is designed to provide a lower cost manufacturing solution."
+  ],
+  [
+   "Do you work with copper and brass materials?",
+   "The shop specializes in powder metallurgy and sintering using materials like copper and brass. They also work with resin materials in their facility."
+  ],
+  [
+   "Can you perform heat treating after sintering?",
+   "Yes, the shop offers in-house heat treating services. This is part of their secondary operations following the sintering process."
+  ],
+  [
+   "Do you offer finishing for sintered metal parts?",
+   "ASCO Sintering provides plating and finishing services for their parts. These services are included to help clients achieve their specific component requirements."
+  ]
+ ]
+}

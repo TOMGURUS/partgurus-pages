@@ -1,0 +1,55 @@
+{
+ "shop": {
+  "name": "AQS",
+  "slug": "aqs",
+  "city": "Fremont",
+  "state": "CA",
+  "year_founded": null,
+  "tagline": "Assembly · PCB / Electronics Assembly",
+  "card_blurb": "This Fremont, CA facility provides assembly and PCB or electronics assembly services.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "AQS has been filmed on the shop floor by PartGurus across 1 tour in Fremont, CA. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Assembly",
+   "PCB / Electronics Assembly"
+  ],
+  "materials": [],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "6n0ksPT9pig",
+   "page": "electronics-pcb-manufacturing",
+   "title": "Electronics & PCB manufacturing",
+   "seconds": 145,
+   "summary": "Located in Silicon Valley, AQS operates an 80,000 square foot facility featuring five production lines. The company specializes in electronics manufacturing services, new product introduction, and comprehensive design support. They assist clients by translating schematics into PCB layouts and Gerber files, or by developing schematics from initial concepts to guide projects through to final manufacturing. The facility maintains the capabilities required to handle high-specification military and medical projects alongside consumer goods and aviation components. Their expertise covers both internal hardware design and external enclosure development. By combining design, prototyping, and production services, the supplier aims to support engineers from the initial idea through to final assembly. They emphasize a collaborative relationship with customers and maintain a focus on domestic manufacturing quality.",
+   "transcript": "AQS is all quality and services. We pride ourselves on having, you know, the best quality, and also we service our customer with the utmost respect, and we try to help them as much as we can.\n\nHi, I'm Peda. I'm here with AQS from the Silicon Valley. We've come to show off our services with EMS, NPI, and also our design services. Well, as you can see, we have an 80,000 foot facility in AQS, and we like to show it off to show everybody that, you know, we have a pristine factory. We have five lines.\n\nIf you're an engineer and you have some kind of design that you want to get made, if you have the schematic, we can help you get from the schematic to the PCB layout into the Gerber file, and then from there we can do the manufacturing for you. And even if you don't have the schematic, we can do the schematic for you. But we can definitely help you from beginning to end. We can also help from the concept all the way through the manufacturing.\n\nWe have several different designs that we have here. We like to show off all of these things because we have the capability of designing and also manufacturing, from, you know, consumer goods all the way through to medical goods. We do some military as well, which is really high spec and mil spec.\n\nThese little interesting computers, or devices, are called Chumby One. What they are are pretty much small computers. It's an ambient device with a Linux operating system, and what it does is it helps you get to your internet life on a daily basis without you having to actually operate it. With them, we helped them design the whole enclosure, and we helped them design the inside as well.\n\nI think the biggest thing that we have to offer is a combination of both design, prototype stage, and then a new product introduction. We can help engineers get their ideas all the way through the production. And what we like to say is that we have the capability to make several different boards, several different sizes. We can do, you know, medical, we can do aviation, we can do military, we can do consumer goods, and we like to help everybody out.\n\nThe one thing that I've learned of coming to the D2P shows for all these years is that we are sort of a family, and we like to work together and try to keep up the good work that we have here in the US, not only in the East Coast but also in the West Coast and everything in between.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "What is the primary manufacturing focus of AQS?",
+   "AQS focuses on assembly and PCB electronics assembly services. Their shop is equipped to handle comprehensive electronics manufacturing projects."
+  ],
+  [
+   "Does AQS provide support for PCB assembly?",
+   "Yes, PCB and electronics assembly is the core of their service offering. They have specific floor capabilities dedicated to this type of work."
+  ],
+  [
+   "Can I view the electronics assembly process at AQS?",
+   "You can view their capabilities through the tour on the PartGurus channel. The footage demonstrates their environment for electronics and PCB manufacturing."
+  ],
+  [
+   "Does AQS specialize in any specific assembly types?",
+   "The shop focuses on electronics and PCB assembly. Their capabilities are geared toward high-quality assembly services for these types of technical products."
+  ],
+  [
+   "How should I start an RFQ for an electronics project?",
+   "You should review their channel to confirm their assembly capabilities fit your needs. When submitting your RFQ, provide your design files and assembly requirements for the PCBs."
+  ]
+ ]
+}

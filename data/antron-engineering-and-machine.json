@@ -1,0 +1,60 @@
+{
+ "shop": {
+  "name": "Antron Engineering & Machine",
+  "slug": "antron-engineering-and-machine",
+  "city": "Bellingham",
+  "state": "MA",
+  "year_founded": null,
+  "tagline": "Screw Machining · CNC Machining · Welding",
+  "card_blurb": "This Bellingham, MA shop does precision machining, screw machining, and assembly work in aluminum, steel, stainless steel, titanium, and plastics.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Antron Engineering & Machine has been filmed on the shop floor by PartGurus across 1 tour in Bellingham, MA. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Screw Machining",
+   "CNC Machining",
+   "Welding",
+   "Assembly",
+   "Metal Casting",
+   "Extrusion"
+  ],
+  "materials": [
+   "Stainless Steel",
+   "Aluminum",
+   "Titanium",
+   "Plastic"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "q9Yq-Nua9J4",
+   "page": "precision-machining-with-quality",
+   "title": "Precision Machining with Quality",
+   "seconds": 109,
+   "summary": "Antron Engineering and Machine provides precision machining, screw machining, and contract manufacturing services for simple to complex parts and assemblies. The shop machines a diverse range of materials including aluminum, steel, stainless steel, plastics, extrusions, castings, Ultem, and titanium. They handle quantities ranging from a single unit to one million pieces. Their capabilities extend to design services using SolidWorks and reverse engineering through the use of a Faro arm, allowing them to take projects from initial print to finished component. Located in Bellingham, Massachusetts, the supplier emphasizes a commitment to high quality. They support customers with inventory control services, including holding parts for up to a year to help reduce customer inventory costs.",
+   "transcript": "You have to have the great quality, and it can't even be good quality. It has to be great quality. And the quantity, whether it's one or a million, it doesn't really matter.\n\nOur booth here is for machining, precision machining, assemblies, contract manufacturing. We machine aluminum, steel, stainless, plastics, extrusions, castings, Ultem, titaniums and whatnot, from raw material.\n\nHi, I'm John Kauker from Antron Engineering in Bellingham, Massachusetts. This is a piece of 7075 aluminum that started out as a very large chunk, and we machined all the surfaces in all directions, including the ID bore. We ended up polishing it at the end to a very high sheen. This particular part goes to a racing car company, and it needs to have a very smooth appearance.\n\nWe can design from scratch with SolidWorks. We have a Faro arm that allows us to reverse engineer. We'll take that part, let's say, for example, this part, and we'll take this from scratch and bring it all the way backwards, from a print to a finished part.\n\nThe nice part about us is we have a lot of precision machining, screw machining, Brown & Sharpe machining. We have a lot of varieties of work. We do a lot of contract manufacturing. So we can take a part from simple to complex, or an assembly from simple to complex, in one-stop shopping. One PO, we cover a lot of bases.\n\nInventory control management: we'll ship parts over a year. You know, we'll hold parts for customers over a year's time. So it makes it very nice for the customer in the long run, keeps their inventory cost down, and we help manage their inventories as well."
+  }
+ ],
+ "qa": [
+  [
+   "What materials do you support for screw machining and CNC work?",
+   "The shop processes stainless steel, aluminum, titanium, and plastic. These materials are used across their machining and manufacturing services."
+  ],
+  [
+   "Does your facility offer assembly services for machined components?",
+   "Yes, Antron Engineering and Machine includes assembly as a key process in their production lineup. They handle this alongside their primary screw machining and CNC operations."
+  ],
+  [
+   "Do you offer welding as part of your metal fabrication services?",
+   "The shop provides welding services in addition to CNC machining and screw machining. These capabilities allow them to support various fabrication needs."
+  ],
+  [
+   "What does your shop tour show about precision machining quality?",
+   "The tour titled Precision Machining with Quality highlights the shop floor environment and operational standards. It provides a view into their approach to maintaining precision across their manufacturing projects."
+  ]
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "shop": {
+  "name": "Armstrong Mold Corporation",
+  "slug": "armstrong-mold-corporation",
+  "city": "East Syracuse",
+  "state": "NY",
+  "year_founded": null,
+  "tagline": "CNC Machining · Assembly · Injection Molding",
+  "card_blurb": "This East Syracuse, NY company makes prototypes and short-run parts in metal and plastic, with plaster mold, sand, and graphite casting, reaction injection molding, and machining.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Armstrong Mold Corporation has been filmed on the shop floor by PartGurus across 1 tour in East Syracuse, NY. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "CNC Machining",
+   "Assembly",
+   "Injection Molding",
+   "Die Casting",
+   "Sand Casting",
+   "Metal Casting",
+   "Powder Coating",
+   "Tooling / Mold Making"
+  ],
+  "materials": [
+   "Aluminum",
+   "Zinc",
+   "Magnesium",
+   "Rubber",
+   "Plastic"
+  ],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "QGVWPyEjH94",
+   "page": "low-volume-metal-components-plastic-components",
+   "title": "Low Volume Metal Components & Plastic Components",
+   "seconds": 130,
+   "summary": "Armstrong Mold Corporation specializes in the production of prototypes and short-run production parts in aluminum and plastic. The facility utilizes a range of manufacturing methodologies, including a one-shot toolless process for producing aluminum, zinc, and magnesium parts for form and function testing, as well as plaster mold casting, sand casting, and graphite casting. They also offer reaction injection molding for large components and operate 30 machining centers to support their production requirements. With capabilities ranging from low-volume runs of 50 pieces to higher-volume production of up to 10,000 pieces, the company emphasizes quick turnaround times for custom projects. They offer tooling guarantees for the life of the program and provide integrated services such as machining and powder coating to meet specific customer needs.",
+   "transcript": "We also offer plaster mold casting, short run, sand casting, short run. We have machining centers, we do machining in 30 machining centers. [unclear] the opportunity to offer low-cost solutions to prototype problems and low-volume production.\n\nHello, I'm Bob Suma from Armstrong Mold, and we are producers of prototypes in both aluminum and plastic, and short run production. One of the unique opportunities that we have for the marketplace is called a one-shot process. It's a toolless process where we can make usable aluminum, zinc and magnesium parts without the investment of any tooling. We can do it in about one to two weeks, and these parts are usable for both testing and form and function.\n\nOne of our other methodologies, that's more of a higher volume methodology for us, is a graphite casting. You can see the intricacy of this, a lot of molded-in detail. I can get into business with this in about four to five weeks. I guarantee my tooling for the life of the program. Then I'll do low volume, from 50 pieces to 5,000, 10,000 pieces.\n\nAnd what we've done here is we've made this from an SLA model. We originally made it as a toolless process, as I showed you earlier, and then what we did is we ended up making it out of fine sand casting. And what we did is machine in the intricate parts of it around in these very basic areas, and we powder-coated, and machine it off to get rid of the masking. And we were able to get a special product to the customer, for a special market, very quickly, in about a four to five week time [unclear].\n\nWhat I have in front of me here now is a RIM, reaction injection molding, part. You can see it's a very large part. This is more or less like an exoskeleton type part. It's an exothermic reaction, means the heat's produced outside the mold. And what ends up happening in this is we inject an A and a B at a mixing center at the, where it's injected, and it expands in the mold. One of the advantages is inexpensive tooling, beautiful part, as you can see, and a very, very quick to market. I'm probably looking at about 10 or 12 weeks. Considerably cheaper than injection molding [unclear].\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "What materials can Armstrong Mold Corporation process for casting?",
+   "They work with aluminum, zinc, and magnesium for various casting needs. They also utilize rubber and plastic materials across their production processes."
+  ],
+  [
+   "Can your shop handle metal casting projects?",
+   "Armstrong Mold Corporation has capabilities for sand casting and general metal casting. They are equipped to produce low volume metal and plastic components."
+  ],
+  [
+   "Do you offer assembly services for molded components?",
+   "Yes, assembly is a listed service offered at their East Syracuse facility. They manage integrated production workflows to complete customer assemblies."
+  ],
+  [
+   "What does the channel show about low volume production?",
+   "Their tour demonstrates a specific focus on low volume metal and plastic component manufacturing. This provides evidence of their ability to support smaller production runs effectively."
+  ]
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "shop": {
+  "name": "Arc-Tronics Inc",
+  "slug": "arc-tronics-inc",
+  "city": "Elk Grove Village",
+  "state": "IL",
+  "year_founded": null,
+  "tagline": "Ultrasonic Welding · Welding · Assembly",
+  "card_blurb": "Located in Elk Grove Village, IL, this company offers PCB assembly, cable and harness assembly, box builds, ultrasonic welding, and heat sealing.",
+  "website_url": "",
+  "phone": "",
+  "about": [
+   "Arc-Tronics Inc has been filmed on the shop floor by PartGurus across 1 tour in Elk Grove Village, IL. Browse the walkthroughs for capability, process and material evidence before you send a quote request."
+  ],
+  "processes": [
+   "Ultrasonic Welding",
+   "Welding",
+   "Assembly",
+   "PCB / Electronics Assembly",
+   "Product Design / Engineering",
+   "Adhesives"
+  ],
+  "materials": [],
+  "industries": [],
+  "certifications": []
+ },
+ "videos": [
+  {
+   "yt": "SX_Lmwg1BEs",
+   "page": "custom-electronics-pcbs-cables-harnesses-box-builds",
+   "title": "Custom Electronics. PCBs, Cables, Harnesses & Box Builds",
+   "seconds": 223,
+   "summary": "Arc-Tronics is an electronic manufacturing services company specializing in printed circuit board assembly, cable and harness assembly, and box build assembly. They also offer ultrasonic welding, heat sealing, and packaging. The company manages low to mid volume production and holds capabilities for complex projects, including 18-layer boards with 3,000 components. Their equipment includes automated pick-and-place machines capable of 70,000 placements per hour. They maintain a second facility focused on cable, harness, and box build production, and they have recently invested in wire processing equipment to increase output fivefold. Their facility is AS9100 and ISO 13485 certified, and they are an ITAR registered facility. Operating two shifts, they serve a variety of sectors including medical device manufacturing, networking equipment, and military applications, such as power distribution for satellite and night-vision hardware. The company does not design products but employs engineers to provide design for manufacturability and design for test services. They also offer a software tool to perform risk analysis on bills of material to identify potential component issues early in the process.",
+   "transcript": "There are over 365 parts on this board, 0201s, micro BGAs on both sides of the board. This is a hundred percent automated.\n\nHi, I'm Michael Goeringer, president of Arc-Tronics. Arc-Tronics is an electronic manufacturing services company specializing in printed circuit board assembly, cable and harness assembly, and box build assembly. We also do ultrasonic welding, heat sealing, packaging. So it's not just an electronic PCB assembly.\n\nYes, everything is US-made. Well, most of it's low to mid volume. Most of the high volume PCB assemblies are done over in Asia. We just did a two and a half million dollar capital equipment expenditure. Our machines from 2006, that place 17,000 placements an hour, now these new machines are placing 70,000 placements an hour. So we're able to be competitive with that. We're doing a capital equipment expenditure on our cable and harness side, which will increase the output by five times of our wire processing equipment.\n\nWe buy the parts, but the customer supplies, they were the ones who designed the product. We don't design any of our own products in-house. We don't compete with our machinery with our customers. We do design for manufacturability and design for tests. We have a half a dozen engineers on staff for that. But as I mentioned before, we don't do conceptual engineering.\n\nThis assembly here is for a customer of ours that does networking equipment. When you go to a Super Bowl and have all the cellphones, with all the people attending large events, it can't handle the cell phone traffic. We actually do the printed circuit board, we do the cable and harness, and we put it into a metal box, and then they put hundreds of them inside of a 45-foot truck, and that handles all the cell phone traffic.\n\nAnd we have a software tool that we use that can take your bill of material, do a risk analysis on it. It has an algorithm in there that tells when these components are going to be obsolete. We work with customers there, identify potential problems before they happen.\n\nThis is a part of a medical device. They are localized MRI machines. This is actually part of a shoulder MRI. It's not actually a flex circuit. This is a five mil FR4 board that's adhesive to a piece of phenolic. We've done 18-layer boards with 3,000 components on it, and I've done boards that are an inch by an inch that have two parts on.\n\nOur second facility does cable and harness and box build. This is a typical harness, something that we manufacture. We do military. We retrofitted the Australian Special Forces with satellites and night-vision equipment, that we built all the power distribution cables for that.\n\nArc-Tronics is an AS9100 certified company. We're also ISO 13485, and we're an ITAR registered facility. We have three pick-and-place machines, our newest line all ASM equipment. We have two shifts that assemble.\n\nBeing a family-owned business, my father started it in 1972. This is our 45th year. We're located in Elk Grove Village, Illinois. It's the largest industrial park in the United States. We're 10 minutes from O'Hare Airport, and I think that because of the Midwestern pricing and having that location and distribution channel has made us successful. Looking forward to working with you and your electronic assembly needs.\n\nSee us and other quality suppliers at d2p.com."
+  }
+ ],
+ "qa": [
+  [
+   "Do you provide PCB and electronics assembly services?",
+   "Yes, Arc-Tronics Inc specializes in PCB and electronics assembly. Their shop tour confirms their capabilities in cable, harness, and box build production."
+  ],
+  [
+   "What does your tour show about custom electronics production?",
+   "The tour provides a look at their production floor where they assemble PCBs, cables, and complex box builds. It demonstrates their workflow for handling custom electronic components."
+  ],
+  [
+   "How do you handle adhesives in your assembly process?",
+   "They utilize adhesives as part of their assembly and electronics production workflow. This allows for precision bonding in custom electronic enclosures and device builds."
+  ]
+ ]
+}
